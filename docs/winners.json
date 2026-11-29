@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T09:38+09:00",
-  "status": "최근 45일 낙찰 880건 중 건축공사 25건",
+  "updated_at": "2026-11-29T17:46+09:00",
+  "status": "최근 45일 낙찰 888건 중 건축공사 26건",
   "diagnostics": {
-    "scanned": 880,
-    "matched": 25,
+    "scanned": 888,
+    "matched": 26,
     "error": "",
     "endpoint": "https://apis.data.go.kr/1230000/as/ScsbidInfoService/getScsbidListSttusCnstwk",
     "fields": "bidNtceNo,bidNtceOrd,bidClsfcNo,rbidNo,ntceDivCd,bidNtceNm,prtcptCnum,bidwinnrNm,bidwinnrBizno,bidwinnrCeoNm,bidwinnrAdrs,bidwinnrTelNo,sucsfbidAmt,sucsfbidRate,rlOpengDt,dminsttCd,dminsttNm,rgstDt,fnlSucsfDate,fnlSucsfCorpOfcl"
@@ -164,6 +164,19 @@
       "bizno": "6108631376",
       "near": false,
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01746496"
+    },
+    {
+      "title": "(가칭)에코3고등학교 교사신축 기계설비공사(계속비)",
+      "agency": "부산광역시교육청",
+      "amount": 2808583630,
+      "date": "2026-09-15",
+      "winner": "케이뉴텍(주)",
+      "ceo": "정종원",
+      "address": "부산광역시 기장군 장안읍 월내2길 40-0",
+      "phone": "051-724-6796",
+      "bizno": "6218156687",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01695380"
     },
     {
       "title": "벌교 농공단지 청년문화센터 건립사업 건축공사",
@@ -478,6 +491,18 @@
       "total": 5120360000,
       "projects": [
         "(긴급)옥동 어울림복합센터 건립공사(건축)"
+      ]
+    },
+    {
+      "name": "케이뉴텍(주)",
+      "ceo": "정종원",
+      "address": "부산광역시 기장군 장안읍 월내2길 40-0",
+      "phone": "051-724-6796",
+      "near": false,
+      "count": 1,
+      "total": 2808583630,
+      "projects": [
+        "(가칭)에코3고등학교 교사신축 기계설비공사(계속비)"
       ]
     },
     {
