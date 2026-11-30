@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30T02:50+09:00",
-  "status": "최근 45일 낙찰 425건 중 건축공사 13건",
+  "updated_at": "2026-11-30T09:15+09:00",
+  "status": "최근 45일 낙찰 445건 중 건축공사 14건",
   "diagnostics": {
-    "scanned": 425,
-    "matched": 13,
+    "scanned": 445,
+    "matched": 14,
     "error": "",
     "endpoint": "https://apis.data.go.kr/1230000/as/ScsbidInfoService/getScsbidListSttusCnstwk",
     "fields": "bidNtceNo,bidNtceOrd,bidClsfcNo,rbidNo,ntceDivCd,bidNtceNm,prtcptCnum,bidwinnrNm,bidwinnrBizno,bidwinnrCeoNm,bidwinnrAdrs,bidwinnrTelNo,sucsfbidAmt,sucsfbidRate,rlOpengDt,dminsttCd,dminsttNm,rgstDt,fnlSucsfDate,fnlSucsfCorpOfcl"
@@ -47,6 +47,19 @@
       "bizno": "6088609100",
       "near": true,
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01728216"
+    },
+    {
+      "title": "가락근린공원 환경개선사업",
+      "agency": "서울특별시 송파구",
+      "amount": 312000000,
+      "date": "2026-09-29",
+      "winner": "한연종합개발(주)",
+      "ceo": "김옥희",
+      "address": "서울특별시 서초구 서초중앙로2길 70, 서일빌딩 302 (서초동)",
+      "phone": "02-525-0777",
+      "bizno": "2148633502",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01743217"
     },
     {
       "title": "사상초등학교 공간재구조화 개축공사(계속비)",
@@ -214,6 +227,18 @@
       "total": 452687153,
       "projects": [
         "남항 석탄부두 하역장비(2호기) 제어방식 개선공사"
+      ]
+    },
+    {
+      "name": "한연종합개발(주)",
+      "ceo": "김옥희",
+      "address": "서울특별시 서초구 서초중앙로2길 70, 서일빌딩 302 (서초동)",
+      "phone": "02-525-0777",
+      "near": true,
+      "count": 1,
+      "total": 312000000,
+      "projects": [
+        "가락근린공원 환경개선사업"
       ]
     },
     {
