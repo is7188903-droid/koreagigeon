@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-05T09:57+09:00",
+  "updated_at": "2026-12-05T18:03+09:00",
   "status": "정상",
   "items": [
+    {
+      "title": "인천시의회 신진영 의원, 구산중 창호 교체사업 조속 추진 촉구 - 경기도민일보 미디어",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PZWtPc1FtVE5lNFN0YUk0RTZNVlg1UUhMVEdVb3B4WVRFQXV6VmhOMnUxdno2UEhZU1FKbVFuZUFnV2MzUHU0ZFdVSzJ1NTJUUVZPQjJzSnRZc1dqcXhQV3FIeVhpR0tQR3c?oc=5",
+      "date": "2026-12-05T13:00+09:00",
+      "press": "경기도민일보 미디어",
+      "topic": "학교 시설 창호 교체"
+    },
     {
       "title": "세종시의회 예결위, 글로벌진로탐험대 25억 전액 삭감…교육예산 재조정 - 대전인터넷신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NTnRzRUlfOWxQbzVLbzRuakY5cUFYVkpwNHdoUjBsTzlrYjdRTFRFanpDNEp4UFpZc1pVWWNiUUxYeld1cEE2WlhyRTZLZw?oc=5",
@@ -52,13 +59,6 @@
       "topic": "전문건설 입찰 제도"
     },
     {
-      "title": "안양시, 道 공공 입찰 실태 조사 ‘우수 시군’ 선정 - 브릿지경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VcnVCYkpEN1NGUWJGalFOVWt2ZjE0eExldmVlbkVzUVFPZzlkYWZKV0oyQ3lUeDQ1NjdfZ2x5UXJGVkdVbFZpV01Wd2lJR1QydW9tWUNiY19jdw?oc=5",
-      "date": "2026-12-03T15:41+09:00",
-      "press": "브릿지경제",
-      "topic": "전문건설 입찰 제도"
-    },
-    {
       "title": "전주시·전북도, 지역 건설업체 일감 확대 - 전라매일",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84TS1hcEpCdk83LWgzSjFoSjNpajlwVnhyTXdGa21YWE81ZWNzV2dfd05DSTFVUl9YVEN1ZGxhbVV3UWFsS29Na3pEYUFZeUpDZHY2bHU4cE5tVEFpaURxX3ZKM3E3eU5MTzBBYjRlWWhZaUM1NjFfTnVmUlhHaUk?oc=5",
       "date": "2026-12-03T15:35+09:00",
@@ -66,24 +66,10 @@
       "topic": "건설 협력업체 모집"
     },
     {
-      "title": "안양시, 경기도 공공입찰 실태조사 '우수 시군' 선정…투명한 건설 문화 선도 - 이로운넷",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DSk9EWHJTM2xoYWV3d0ttTnI1NlptbGhnd09NZUVuTHVHcGk4WW1nLURXWXZ1SG1nOTkzc1VodmlZYnFDeVlkWnE1X0MtS0tCeDNEUzBuNzJaM0lpRU80TUJQeDJGUQ?oc=5",
-      "date": "2026-12-03T15:28+09:00",
-      "press": "이로운넷",
-      "topic": "전문건설 입찰 제도"
-    },
-    {
       "title": "교육부 예산 119.2조 확정…국회서 1.6조 늘었지만 교부금은 그대로 - 교육플러스",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JX0RNUEhYbERaNnIxRHhYVkVsTmh0LUhMbWY4STVmMG9ycEkyZFNMbGtfT1g5OTc2aHB6VTJTeHlULS0yNUZXMi1vZmZKVmNCUllGMW1qeG5fRzJTQ3pLOUI4Nk1HbDQ?oc=5",
       "date": "2026-12-03T09:55+09:00",
       "press": "교육플러스",
-      "topic": "학교 시설 창호 교체"
-    },
-    {
-      "title": "내년 교육부 예산 119.2조 확정…교부금 내국세 연동 55년 만에 폐지 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01aU9DUEN0UFR4UVlYR3dTRlBYdUZsSmQyeDJNRGV2ZXBaR0Z2T09xODd6MWItM0ZaWTR2cW11UWo2Y3VwN1IxY01LRTlXQ3dXUWNQOUNxQ251dw?oc=5",
-      "date": "2026-12-03T08:29+09:00",
-      "press": "뉴스1",
       "topic": "학교 시설 창호 교체"
     },
     {
@@ -94,18 +80,18 @@
       "topic": "건설 협력업체 모집"
     },
     {
+      "title": "“지역 건설경기 살려라”, 충남도 대형 건설사 협력 기회 확대 - 서울신문",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4TElTZVh3ZnEyY250N1pJZ1o4Y09aQm4zOHo3MWlIVlQwVVZsbEkzdm9JcC1jbUpXTTJwSVRHUWNUMEY0Sk1qV3hiZ191ZEdYTWxoRW1oYw?oc=5",
+      "date": "2026-12-02T18:25+09:00",
+      "press": "서울신문",
+      "topic": "건설 협력업체 모집"
+    },
+    {
       "title": "가공송전 전문회사 제도 신설 추진…송전공사 시장 재편 예고 - 전기신문",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SRDRtUE54RlF0djQzVmY4TkpaS3FsTHZPTnRHTldLRmQ5YmVmZWxOaWthMjlJbUZvWkVoR2YxVDk4bC1UV1Zyd0RSVDVUX0wxYXdvYXVINXVhVVhkN0pCTHFxSUkxNWZHN0UtTUJ2VmLSAXBBVV95cUxPUkQ0bVBOeEZRdHY0M1ZmOE5KWktxbEx2T050R05XS0ZkOWJlZmVsTmlrYTI5SW1Gb1pFaEdmMVQ5OGwtVFdWcndEUlQ1VF9MMWF3b2F1SDV1YVVYZDdKQkxxcUlJMTVmRzdFLU1CdlZi?oc=5",
       "date": "2026-12-02T17:50+09:00",
       "press": "전기신문",
       "topic": "전문건설 입찰 제도"
-    },
-    {
-      "title": "충남도 신뢰건설기업 100곳 인증…국내 대형 건설사 26곳과 상생 협약 - 타파인",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkZFMzNXZITUg3aFdPY1A2OHNZZWg4Q1BFUzF0WFFLdklSYmtlT2dtaUFvOXJRal9sbUZBMXhVbmxpQXFXYzl3MklUNzRtVlBUa1M3dmZKZHY?oc=5",
-      "date": "2026-12-02T17:39+09:00",
-      "press": "타파인",
-      "topic": "건설 협력업체 모집"
     },
     {
       "title": "의왕시, 경기도 ‘공공입찰 실태조사 평가’ 그룹 최고점으로 우수 시 선정…연합포토클럽 사진전 개막 등 - 대한경제",
@@ -115,24 +101,31 @@
       "topic": "전문건설 입찰 제도"
     },
     {
-      "title": "충남도, ‘신뢰건설기업’ 100개사 선정…대형 건설사 26곳과 상생 맞손 - 신아일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIUHBBaXVveGhoYnNwY192eVJMV080Sm0tRFBIdjVzZEM5WFpRRlYxY2h6VVpQQjZPQzZ3dEJJUmc5c1hhRl93WFE4NXh3eGdHSkJsejFjci13YS1HVmlxWDgwWFVueThMLUQyMUtxMDY?oc=5",
-      "date": "2026-12-02T16:25+09:00",
-      "press": "신아일보",
+      "title": "충남도, 신뢰건설기업 100개사 선정 - 대전일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LY0puMFZzckRBSnRpak9DT3FDQnBwSHVHT0NfcFhqem50NWdKNjN3c2YzQU9QbkpDZjlJWWNVMFd6WE5UdmM3YlVMaGZXRHBwdVVqWmpQMEh6a2MzNzg4QmVnTlJ3S3lWcDEzS1dmNNIBc0FVX3lxTE5FTVBJVGJLXzR5UDg3UUR1QjhGcU1jMnRkRnk2VTRJTWp3YVJHUE1hSWJpNlN6RTZmaU5LU1lqdlZWTnRhTFFPUEV4UUxhMHhqc2xOZzZqSWFPWElmZEUzVGhjUXFtNmJleWF3bFN3Z0RIZzg?oc=5",
+      "date": "2026-12-02T16:27+09:00",
+      "press": "대전일보",
       "topic": "건설 협력업체 모집"
     },
     {
-      "title": "충남 신뢰건설기업 100곳 선정…대형 건설사 26곳과 상생협력 확대 - 뉴스홈(newshome)",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51UTZhREpHSUNkcmVoZlVXSmhHcjI2cEQxUlEzM3RjTEtKT0VOUmtEbmFZZXI3ZEo1QW02ZWRtNDBZcW1Ed3VuU2ZHN2c5WU5JOERIek1Cd0Y1aXJaQy1nZ1V3SlQtZHQxQ2VRZ1ln?oc=5",
-      "date": "2026-12-02T16:16+09:00",
-      "press": "뉴스홈(newshome)",
+      "title": "충남도, '신뢰건설기업 선정' 대형 건설사 26곳과 상생 협력 - 브레이크뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52ZFdJcE9rWm9UaDFyWGJVdHdFNnBsN0ltclRmMzMwTU9nT0ctRVEwcDY5TE1UQy05R1d5VXZoTmZiWjkxLXo1aA?oc=5",
+      "date": "2026-12-02T15:41+09:00",
+      "press": "브레이크뉴스",
       "topic": "건설 협력업체 모집"
     },
     {
-      "title": "충남도, 제4기 신뢰건설기업 100개사 선정...대형 건설사 26곳과 상생협약 - 뉴스파고",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBxa1BNWTJfcTRfS0ZHNXdDUUF1RUNibkJqTm05RGRQZDlEMHZ3RFN6QS1qVG5SaVRRLTlHaEdiUjhjUFB4?oc=5",
-      "date": "2026-12-02T16:09+09:00",
-      "press": "뉴스파고",
+      "title": "의왕시, 부적격 건설업체 입찰 차단…경기도 평가 ‘최고점’ - 중부일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13dENGMkJMNjRDR3NKT2FiMC1aWFU0MFM2TFR3X1JueXZkcEVNODY5ZkxaLVFucnpNNFhfcTNxeHhGZ2dDTmhxdE9EaEdFNS0yWTJuMUhIaDQ0WXpWQk9LQWhxX3N4b0xJbFhuYmJSOA?oc=5",
+      "date": "2026-12-02T13:56+09:00",
+      "press": "중부일보",
+      "topic": "전문건설 입찰 제도"
+    },
+    {
+      "title": "도봉구, 15일 '서울아레나와 함께하는 지역인재 채용설명회' - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51STlBS1htaVhveEdJOUZadHJ4UXdpMS1ubnZ2Y3FkQ0Z2Z1RwQVA5ZDVkeHpRZkE3SFlJTFJET1lvMkNYbEpDNXFuYkhlYjNWRklGZDdBMFNsbXfSAWBBVV95cUxORVhDV3RXOXVEbUdUTk55Q2lGelhKOEw0S3pwUzREUThjdG1ZUUZqMG0ydmkxSW9zUFE2ZlBOYWFmRjRIMVFfV0J5dUt0OWlVMmpmUmZJajd4dEYzdXRHWXc?oc=5",
+      "date": "2026-12-02T13:36+09:00",
+      "press": "연합뉴스",
       "topic": "건설 협력업체 모집"
     },
     {
@@ -164,13 +157,6 @@
       "topic": "금속창호 공사"
     },
     {
-      "title": "울주군 건설현장서 6억5700만원 불법 재하도급 적발 - 울산매일 - 울산최초, 최고의 조간신문",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03N2xMTTlwQUxhZDJKNE1UclZLbkRYZmdOWVVnRlJsSmpEaXVsZmZPRjFFMDJPZzZyN0tfSm14LWdCZmw0UXJZb1VWb1YwUlhhSVd6Sjh4X2U1dWRFUUU4MzZXZDlKa243bXFsekNB0gFuQVVfeXFMTTc3bExNOXBBTGFkMko0TVRyVktuRFhmZ05ZVWdGUmxKakRpdWxmZk9GMUUwMk9nNnI3S19KbXgtZ0JmbDRRcllvVVZvVjBSWGFJV3pKOHhfZTV1ZEVRRTgzNldkOUprbjdtcWx6Q0E?oc=5",
-      "date": "2026-12-01T17:25+09:00",
-      "press": "울산매일 - 울산최초, 최고의 조간신문",
-      "topic": "금속창호 공사"
-    },
-    {
       "title": "무자격 업체에 공사 맡겨…경상권 건설현장 불법하도급 무더기 적발 - 한겨레",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aTnZjQmZqajB5LUpTdk84cjZZMGJVMUh4ZEhrZnBIZlhVSy1iNzdrWDJ3clBxVEZLejhzeU9XbXc2bmgzYkhacENiRDcxUl9uY3g4SUxBMWlYSC0zck9SYXVUaHdpX2tLbnJaejJiRFcyQQ?oc=5",
       "date": "2026-12-01T13:53+09:00",
@@ -199,6 +185,13 @@
       "topic": "금속창호 공사"
     },
     {
+      "title": "경상권 건설현장 15곳서 불법하도급 28건…무등록 업체 시공 최다 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvVUxKVkpIU3lxRzliNXZXMW5ETUNINDNhcjhqUFZtam85TFd4cm9LMjRDWnBaRkE2aE9XcTJEYVhVVW9PbHhVZGpCU1NPVjhJMzBTOW5pdGhUQW8?oc=5",
+      "date": "2026-12-01T11:00+09:00",
+      "press": "뉴스1",
+      "topic": "금속창호 공사"
+    },
+    {
       "title": "[2026 건설협력증진대상] 종합대상 - 계룡건설산업 - 대한경제",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pczdPdXBjS05Vc29VNlBJbDZpUnJLemFPeHhuVHRNcUFsUmt0cjJGaEVwODNHbXFxRzIwOVlKVWYyWWNHSUoxeGhaNkVjcndHeTVXLUlFQ1A0bE93Zmk2Q2t1cFc5ZGEyNGc1RVIyMjFpcVU?oc=5",
       "date": "2026-12-01T09:52+09:00",
@@ -211,6 +204,13 @@
       "date": "2026-12-01T06:00+09:00",
       "press": "대한경제",
       "topic": "금속창호 공사"
+    },
+    {
+      "title": "‘수·위탁 분쟁조정제’가 피해 전문건설 해결사 - 대한전문건설신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ga2U1ZjUzN2pkN3VYdk01ekl6bi1pTWV3blFFaVVlTGdoVjcwOFVYal9iYUVRSDdyck5PTDRtSTB1eG01TWU2MWFYcWstcFdfblRmY2FCZjlOS3BxVXg3bjNiOVpseEI20gFsQVVfeXFMUG1TWFVnSWlYLWM3OElNRXBQUGI1Z05YN0YzZGVnemRoUXQyUnFYbzA1X2lkQXN1NF9Tc2RndWVhWGZTMWs5cmEzZWtKQnd1N2RoNDNsdjVXTmo4Nk13cDlneEh6TDZyRWUzZVZD?oc=5",
+      "date": "2026-11-27T08:00+09:00",
+      "press": "대한전문건설신문",
+      "topic": "전문건설 입찰 제도"
     }
   ]
 }
