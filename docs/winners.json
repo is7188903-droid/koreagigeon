@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T09:03+09:00",
-  "status": "최근 45일 낙찰 917건 중 건축공사 28건",
+  "updated_at": "2026-12-06T16:31+09:00",
+  "status": "최근 45일 낙찰 930건 중 건축공사 28건",
   "diagnostics": {
-    "scanned": 917,
+    "scanned": 930,
     "matched": 28,
     "error": "",
     "endpoint": "https://apis.data.go.kr/1230000/as/ScsbidInfoService/getScsbidListSttusCnstwk",
