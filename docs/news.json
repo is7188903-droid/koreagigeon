@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-16T21:24+09:00",
+  "updated_at": "2026-12-17T11:24+09:00",
   "status": "정상",
   "items": [
+    {
+      "title": "전북도회, 2026년도 전문건설업 실적신고 강습회 개최 - 대한전문건설신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yZU1WTU1kOXZRbTlJTEw2ZUxMT0l3MWlZUzlTb09LY1RuS25wbnFsQmNtTlR3eE1CSzlUWWp1VFdJNENicHg1dHlVQXVhNkJOSGtvR1hhN0tTeEhsbzFxOFUzMVpKVjc50gFsQVVfeXFMT3U1Y1lzNWZQODZrdllsQ3cyOFhvQXMwSk9SWjNKVTRQejItMURjYWFZYVJrMzNmd2hMOWo0M29LSTFYVHdsaEZSY0NNUkxBSWxWU0xFcHk0dy1HbjZhVlZtV2lwNGR1UHNkMURO?oc=5",
+      "date": "2026-12-16T17:42+09:00",
+      "press": "대한전문건설신문",
+      "topic": "전문건설 입찰 제도"
+    },
     {
       "title": "전문건설협회 전북도회, 실적신고 실무 강습회 개최 - 전북도민일보",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EbS0tcmdUR1k1WG1OZFhubE55Q2k3QWozQjJNUk1xUl9HZVNEMVJBSFhTaVhlcVBQTjFpeS04Y3lwZHl6WDZmN1FVdnJ0M1M4X3JuUnVVZVBqWUFQendvcVFycWJSU3BteVl3?oc=5",
@@ -31,13 +38,6 @@
       "topic": "전문건설 입찰 제도"
     },
     {
-      "title": "대원, 부산 감천동 ‘하수관로 확충사업’ 수주…물 기반시설 역량 강화 - 팍스경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlMzY1cjd4dmR3Q240UGI2bFRiNW13SndLQkRNT3NVUXZvXzFxWEwyLXhFVWEzVlBTcGNBSWY2V1dUNHVxaklGazlUM25kTmh2QVNESWxjYU0zQV95Q2Zra3NFS1ZJZms?oc=5",
-      "date": "2026-12-14T09:08+09:00",
-      "press": "팍스경제TV",
-      "topic": "건설 협력업체 모집"
-    },
-    {
       "title": "[집중조명] 공정 건설 실현 위한 ‘주계약자 공동도급’ ③ - 기계설비신문",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UcGlLemRxZ2VBVUFnMTU0Yk1Uc3NPcFdBSmpjNGowY3ZkN2VlTDZYVTVVbndwRzBnZHhwd0JnMUt6Y29aN3VVYjRocjJKTTZDLS1oQzVQTVJ4Nzc2dnZicHlmay00OUZ1eDlJNA?oc=5",
       "date": "2026-12-14T06:00+09:00",
@@ -56,6 +56,13 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10aElvaVd6RUZmU0EwSGNiZnhiTFR0VXlWQWNTaFlEOC1nQUxXem1MMFd6VENEbk9XeWtVZ0htblJicml2aFVnMTdEQnpLTUprZERHbk9XY0x0c0U0WmJqR28tODZZUQ?oc=5",
       "date": "2026-12-11T13:00+09:00",
       "press": "한국농어촌방송",
+      "topic": "건설 협력업체 모집"
+    },
+    {
+      "title": "경기도일자리재단, 반도체 건설 전문인력 양성 나선다…관계기관 맞손 - 경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WTUs5WkVaX2Vwbkl0NE5tUjRsdDVqMjNXNmo0T1pBOEkxR2F1UVhnek9wSGxHRy1CZWtPU3dabHFneGxPZXNRcFZpTFNFeFFlOWY1ZVlGQ09GSURBVXFNU3F3?oc=5",
+      "date": "2026-12-09T18:15+09:00",
+      "press": "경기신문",
       "topic": "건설 협력업체 모집"
     },
     {
@@ -87,11 +94,11 @@
       "topic": "건설 협력업체 모집"
     },
     {
-      "title": "대한전문건설협회 경기도회·경기도의회, 지역 건설산업 활성화 머리 맞대 - 경기일보",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GNjV4MVhuSENrMUpuQmFFX1JkMVo2eWRlNjk0NWpNam5zVmdkZFhiYWVKSzFkRHFUZmZ6VFN4N1RNYUY5VGF3VlBSSE12SnJucUtTbkJSRTgzcmc?oc=5",
-      "date": "2026-12-06T14:59+09:00",
-      "press": "경기일보",
-      "topic": "전문건설 입찰 제도"
+      "title": "신진영 인천시의원, 구산중학교 창호 탈락 사고…시설개선 조속 추진 촉구 - 내외일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZYUdGZmtYeEJRbktWRzRsZjJRRW1LblNYd1lDVVpsaGxLQlZqcHN1aU5oTWZ5d3hETnRXbnFmY2VzdHdNQXJvbjJvdFNBOHA5VjBoUmVidjBHZU9rcEZKUTc0X3g1THNmNTVYWlRGOA?oc=5",
+      "date": "2026-12-04T16:12+09:00",
+      "press": "내외일보",
+      "topic": "학교 시설 창호 교체"
     },
     {
       "title": "김성제 의왕시장 “공정한 건설시장 조성과 지역건설산업 활성화 추진할 것” > 뉴스 - 더코리아",
@@ -101,11 +108,25 @@
       "topic": "전문건설 입찰 제도"
     },
     {
+      "title": "최현덕 남양주시장, 왕숙신도시 개발 효과 지역경제로…지역업체 400여 명 참여해 상생 논의 - 필드뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UTlFoMGlfMy1pbUp6Z0t2X2R6ZVVLYXV6bzRaZ19zb2ZLMzhUVVZHaXd4M3hQRTFzVkpNTjBjNlM0eDJaWHlrajVvRFg5a21MaXdZaUV0YUJCOGFLYkZpWFRXSFZmYy1C0gFsQVVfeXFMTUF0OV9lVU9Ca1pFS0p6X01HZHhvMzRwdU5maVZScVdQd0pnak9lZUs2dENTU2V0dDRvX2EySEU5ZHRySUNGZ0FlQ0s0UkJLY3ZCd2FkS0VuNHphRkhQZzJlOUE4dWwyekpXZjQt?oc=5",
+      "date": "2026-12-03T17:34+09:00",
+      "press": "필드뉴스",
+      "topic": "금속창호 공사"
+    },
+    {
       "title": "남양주시, 신도시 공사 상생 협력…발주 계획 브리핑 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PdExVajU1VWpCOU9ZUDBIb0hvRV9hb3hHMUpxQ3ZzM1c4NHYyclVrazV0U1k5OHVtczlvalFWeE9IU29WNEtONzk3Qm54ZzBVOW5McXhrVUxZSnfSAWBBVV95cUxPNHFfV0tpNkFHbU91dm1KcEs5VlRNZkZQN25lYlVXY0o3SnBmdVFQTW96d1RVZV9QVmNPU09hX250X2VCRkhJSWNjSVphZ3oyQTlnaXVSaDUzSUZxaGpKR2k?oc=5",
       "date": "2026-12-03T17:08+09:00",
       "press": "연합뉴스",
       "topic": "금속창호 공사"
+    },
+    {
+      "title": "교육부 예산 119.2조 확정…국회서 1.6조 늘었지만 교부금은 그대로 - 교육플러스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JX0RNUEhYbERaNnIxRHhYVkVsTmh0LUhMbWY4STVmMG9ycEkyZFNMbGtfT1g5OTc2aHB6VTJTeHlULS0yNUZXMi1vZmZKVmNCUllGMW1qeG5fRzJTQ3pLOUI4Nk1HbDQ?oc=5",
+      "date": "2026-12-03T17:00+09:00",
+      "press": "교육플러스",
+      "topic": "학교 시설 창호 교체"
     },
     {
       "title": "가공송전 전문회사 제도 신설 추진…송전공사 시장 재편 예고 - 전기신문",
