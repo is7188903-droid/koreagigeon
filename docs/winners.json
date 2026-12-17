@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-17T18:49+09:00",
+  "updated_at": "2026-12-18T01:34+09:00",
   "status": "낙찰정보 수집 실패 · 공공데이터포털에서 낙찰정보서비스 활용신청 필요할 수 있음",
   "diagnostics": {
     "scanned": 0,
     "matched": 0,
-    "error": "ScsbidInfoService: RemoteDisconnected Remote end closed connection without response",
-    "endpoint": "https://apis.data.go.kr/1230000/as/ScsbidInfoService/getScsbidListSttusCnstwk"
+    "error": "ScsbidInfoService: RemoteDisconnected Remote end closed connection without response"
   },
   "projects": [],
   "companies": []
