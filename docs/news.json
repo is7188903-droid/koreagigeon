@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-18T22:52+09:00",
+  "updated_at": "2026-12-19T03:54+09:00",
   "status": "정상",
   "items": [
-    {
-      "title": "경기도, 대형건설사 26곳과 상생협약…지역 건설업체 수주 확대 - 광역행정신문",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1UT0xvaklVMWZ2U1YwNHA4dFNnYlROS0ZTOWdkMUx5WDIyTU9uc3NlbjhHaTZJX0hTNE5lTHFOYmh3OGlJ?oc=5",
-      "date": "2026-12-18T18:50+09:00",
-      "press": "광역행정신문",
-      "topic": "건설 협력업체 모집"
-    },
     {
       "title": "경기도, 대형건설사 26곳과 손잡고 지역 건설업체 수주 기회 확대 - 영남연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RejR3akFNdjQ5NDI0NVRBaXNhOW5BVnJURlZIQXJQSnRDRjFmWFMxdGhaVm5MSE0ySlA5ekllbDN2YzJFSVlhVGJPVnhKekhEREJVMHVFZk1JeDJQOExIeFpVTmhjakg4aGpzNk85WQ?oc=5",
@@ -22,6 +15,13 @@
       "date": "2026-12-18T04:33+09:00",
       "press": "IndexBox",
       "topic": "금속창호 공사"
+    },
+    {
+      "title": "조달청, 비수도권 우대 넓히고 '무분별 입찰' 막는다 - 조달경제신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tbGZVVlRxWnA5VGhvNnFuZnlKUFlUOXlSYW9fT1lDNF80RHItbkQ2dW9DVUpvWFAtVlQ3cXNNaXJ0dFJhUmM3aVZ6VkpBRlVRVUdYcUk4WUJLLXRMdk12WlpkTmM3Wk9zRDl3NG53?oc=5",
+      "date": "2026-12-17T17:05+09:00",
+      "press": "조달경제신문",
+      "topic": "전문건설 입찰 제도"
     },
     {
       "title": "안양시 평촌동, ㈜금성으로부터 이웃돕기 성금 1천만 원 기탁 받아 - 안양신문",
@@ -45,20 +45,6 @@
       "topic": "전문건설 입찰 제도"
     },
     {
-      "title": "전문건설협회 전북도회, 실적신고 실무 강습회 개최 - 전북도민일보",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EbS0tcmdUR1k1WG1OZFhubE55Q2k3QWozQjJNUk1xUl9HZVNEMVJBSFhTaVhlcVBQTjFpeS04Y3lwZHl6WDZmN1FVdnJ0M1M4X3JuUnVVZVBqWUFQendvcVFycWJSU3BteVl3?oc=5",
-      "date": "2026-12-16T16:15+09:00",
-      "press": "전북도민일보",
-      "topic": "전문건설 입찰 제도"
-    },
-    {
-      "title": "전문건설협회 전북도회, 실적신고 실무 역량 강화 - 전라매일",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GT3dUcjJsU2RZdEl3b0ZTa3ktOTg4UUZFbU5aRms2MHQ4bGIwTjVGWTNNdlJraS1JVkozTHhNUm93UVAwV3pDRDNqalhCMTBlakE?oc=5",
-      "date": "2026-12-16T16:01+09:00",
-      "press": "전라매일",
-      "topic": "전문건설 입찰 제도"
-    },
-    {
       "title": "전문건설협회 전북도회, '2026년도 전문건설업 실적신고 강습회' 개최 - 전라일보",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LcU93SkhwMUw3RWhYbTJUb3M1bWJNaGVQWk5KeE9ZSnBJeHIwXzl0Qm5XQWRfOFh1OFlDM2oxY0trNUtJNTVaZWZWQVFMSXF1ZzdkcTFjTlJodFBZeTY2S2ZrclVhd2V4d0J4US02Vm_SAXBBVV95cUxOS3FPd0pIcDFMN0VoWG0yVG9zNW1iTWhlUFpOSnhPWUpwSXhyMF85dEJuV0FkXzhYdThZQzNqMWNLazVLSTU1WmVmVkFRTElxdWc3ZHExY05SaHRQWXk2Nktma3JVYXdleHdCeFEtNlZv?oc=5",
       "date": "2026-12-16T15:23+09:00",
@@ -66,10 +52,17 @@
       "topic": "전문건설 입찰 제도"
     },
     {
-      "title": "대한전문건설협회 전북특별자치도회 전문건설업 실적신고 강습회 개최 - 전북제일신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aUEhpckM5YUJPcVNRRDcweVBNX3dNSDNRdkVvZ09DQktaTy1FWUIzYUl6ODR6MFNfdTdYdGVaQjZHZ0s0cXFJQ19hLThPeGV3RjJJYmp0WlJNNjV1MUFkQTczbTdKQlYwSFE?oc=5",
-      "date": "2026-12-16T15:10+09:00",
-      "press": "전북제일신문",
+      "title": "국토부, '무풍지대' 건설업 공제조합에 메스…시공능력평가도 개선 - 스트레이트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jNHd4TVFzaGp1bDFpX3VsTFA5YVg1empRV2szRFlYbUhFVnFkbzNrcUlJQ29OWlhNcGxteDNrUk9VRl9jbGFVeHM5djk2YURJU0dPeDloRW12Q1ozRnBNU3YxM19lNlhnd3JMQW9WR09RZFnSAXdBVV95cUxQc1d3d2lUc1k2VTk2dTY5LUtWaWp4bjFnZ3FQUDZHNmZqcVlZQ0ZNbkpIaEZrRk1FcmNpZV9JV0pzNFBfRXZyZktPT0RfNl9zazFNV0YyRDBTMTVySm81aUlLMExUU0ZaOE5yWTNLVkZFcGM5cWkxRQ?oc=5",
+      "date": "2026-12-15T16:23+09:00",
+      "press": "스트레이트뉴스",
+      "topic": "전문건설 입찰 제도"
+    },
+    {
+      "title": "한국도로공사, 입찰업체 평가 'AI 부정행위' 원천 차단 - 한국건설신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wdnN0bDIxbm9rVFUzd2huVnJhUXJzcEJudFBzcjRiZElqdmNIRFhqbG9vUWZFRVdqbTZsZUxHbVFndWZybWY0dTdweDNhVHItc3NRSGRGY3NjcjFVV3MzNWMzMG9zcU9VaEFz?oc=5",
+      "date": "2026-12-15T13:20+09:00",
+      "press": "한국건설신문",
       "topic": "전문건설 입찰 제도"
     },
     {
@@ -87,17 +80,24 @@
       "topic": "건설 협력업체 모집"
     },
     {
+      "title": "금호건설, 바닥충격음 차단구조 경량·중량충격음 1급 성능인정 획득 - 팍스경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RakU0UVVXNW8zd2cwWFZENDBlV21pcHZxQTlaTnh3ekNEOTd6LTNLWFVDUmZsZktSWHNBRE5lcjBranQ3Qk1ZbDlhTENKcGRVRFp5SExZempJZ1Fad3hRSEZ1bGR6dnM5?oc=5",
+      "date": "2026-12-10T09:53+09:00",
+      "press": "팍스경제TV",
+      "topic": "건설 협력업체 모집"
+    },
+    {
+      "title": "경기도일자리재단, 반도체 건설 전문인력 양성 나선다…관계기관 맞손 - 경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WTUs5WkVaX2Vwbkl0NE5tUjRsdDVqMjNXNmo0T1pBOEkxR2F1UVhnek9wSGxHRy1CZWtPU3dabHFneGxPZXNRcFZpTFNFeFFlOWY1ZVlGQ09GSURBVXFNU3F3?oc=5",
+      "date": "2026-12-09T18:15+09:00",
+      "press": "경기신문",
+      "topic": "건설 협력업체 모집"
+    },
+    {
       "title": "경기도일자리재단-수원고용센터·건설근로자공제회 경기지사 반도체 건설인력 양성 협약 - 프레시안",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU3ZBenJNMnJvOXZreDQwUmZycUUzazItV19xeEhiczJTSUR0N2kxeEZZWkpwdkVjY3lOWmsxT0UtYVg2TnZPaTlHZGliNm90S254VGc0d3FIR3JEMTRjMXJJS2dMdUZJV2Q2bDdYTTZIT2pGX0R5eXlOS3lfN3FmWTdfOWFoN2pSQ1ZpbkhyajVqcF9LVEVGMmw3Yk5zbEktQlUwY2NiUzQtWmx2eGI0cQ?oc=5",
       "date": "2026-12-09T17:00+09:00",
       "press": "프레시안",
-      "topic": "건설 협력업체 모집"
-    },
-    {
-      "title": "칸화성은 12월에 약 2,000명의 근로자를 채용해야 합니다. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTl5TXQ2dExkbGFNOTFocjB4R0Zmc3VMTmVnUzd5U2hkb1FmTFhPVDAweWNxWnJSaVlOMlF5M0RlZ2stTDROeVJ0U2h5d29lMFc4czFDWDZXSS1uazNwYWV3Y29DNEsyZmxJazU1RWdzaHh6QkctakVoZmt3U0lEQXA4UFNRQzdPUjBhSQ?oc=5",
-      "date": "2026-12-09T17:00+09:00",
-      "press": "Vietnam.vn",
       "topic": "건설 협력업체 모집"
     },
     {
