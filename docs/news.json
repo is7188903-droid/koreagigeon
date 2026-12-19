@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:47+09:00",
+  "updated_at": "2026-12-19T11:10+09:00",
   "status": "정상",
   "items": [
     {
@@ -8,6 +8,13 @@
       "date": "2026-12-18T17:39+09:00",
       "press": "영남연합뉴스",
       "topic": "건설 협력업체 모집"
+    },
+    {
+      "title": "건실한 중소 건설업체 수주 기회 늘린다 - 서울Pn",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ubUFKUGpzSTVIQWtvX3VpWU15WnN6SlF0LVp6bDg4MUdFc3doY3Z3RF9VMUl6UFd0eW96Y1IwLWdjRzlBVFFUbzY4V2czQzM4R0FxeHVtM05pZVZyQzAzbno0Y04zRlhoQXBiZFBFaU82X3VDalZ0bTFn?oc=5",
+      "date": "2026-12-18T06:17+09:00",
+      "press": "서울Pn",
+      "topic": "전문건설 입찰 제도"
     },
     {
       "title": "부에노스아이레스 광역권 건설비, 2026년 11월 2.1% 상승 - IndexBox",
@@ -45,13 +52,6 @@
       "topic": "전문건설 입찰 제도"
     },
     {
-      "title": "전문건설협회 전북도회, '2026년도 전문건설업 실적신고 강습회' 개최 - 전라일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LcU93SkhwMUw3RWhYbTJUb3M1bWJNaGVQWk5KeE9ZSnBJeHIwXzl0Qm5XQWRfOFh1OFlDM2oxY0trNUtJNTVaZWZWQVFMSXF1ZzdkcTFjTlJodFBZeTY2S2ZrclVhd2V4d0J4US02Vm_SAXBBVV95cUxOS3FPd0pIcDFMN0VoWG0yVG9zNW1iTWhlUFpOSnhPWUpwSXhyMF85dEJuV0FkXzhYdThZQzNqMWNLazVLSTU1WmVmVkFRTElxdWc3ZHExY05SaHRQWXk2Nktma3JVYXdleHdCeFEtNlZv?oc=5",
-      "date": "2026-12-16T15:23+09:00",
-      "press": "전라일보",
-      "topic": "전문건설 입찰 제도"
-    },
-    {
       "title": "국토부, '무풍지대' 건설업 공제조합에 메스…시공능력평가도 개선 - 스트레이트뉴스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jNHd4TVFzaGp1bDFpX3VsTFA5YVg1empRV2szRFlYbUhFVnFkbzNrcUlJQ29OWlhNcGxteDNrUk9VRl9jbGFVeHM5djk2YURJU0dPeDloRW12Q1ozRnBNU3YxM19lNlhnd3JMQW9WR09RZFnSAXdBVV95cUxQc1d3d2lUc1k2VTk2dTY5LUtWaWp4bjFnZ3FQUDZHNmZqcVlZQ0ZNbkpIaEZrRk1FcmNpZV9JV0pzNFBfRXZyZktPT0RfNl9zazFNV0YyRDBTMTVySm81aUlLMExUU0ZaOE5yWTNLVkZFcGM5cWkxRQ?oc=5",
       "date": "2026-12-15T16:23+09:00",
@@ -66,18 +66,25 @@
       "topic": "전문건설 입찰 제도"
     },
     {
-      "title": "[집중조명] 공정 건설 실현 위한 ‘주계약자 공동도급’ ③ - 기계설비신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UcGlLemRxZ2VBVUFnMTU0Yk1Uc3NPcFdBSmpjNGowY3ZkN2VlTDZYVTVVbndwRzBnZHhwd0JnMUt6Y29aN3VVYjRocjJKTTZDLS1oQzVQTVJ4Nzc2dnZicHlmay00OUZ1eDlJNA?oc=5",
-      "date": "2026-12-14T06:00+09:00",
-      "press": "기계설비신문",
-      "topic": "전문건설 입찰 제도"
-    },
-    {
       "title": "[분양공고 톺아보기] '용인 반도체클러스터 라온프라이빗 파크원', 반경 2.4㎞에 폐수·폐기물…공고엔 \"이의 제기 못 한다\" - 한국농어촌방송",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10aElvaVd6RUZmU0EwSGNiZnhiTFR0VXlWQWNTaFlEOC1nQUxXem1MMFd6VENEbk9XeWtVZ0htblJicml2aFVnMTdEQnpLTUprZERHbk9XY0x0c0U0WmJqR28tODZZUQ?oc=5",
       "date": "2026-12-11T13:00+09:00",
       "press": "한국농어촌방송",
       "topic": "건설 협력업체 모집"
+    },
+    {
+      "title": "금호건설, 바닥충격음 차단구조 경량·중량충격음 1급 성능인정 획득 - 팍스경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RakU0UVVXNW8zd2cwWFZENDBlV21pcHZxQTlaTnh3ekNEOTd6LTNLWFVDUmZsZktSWHNBRE5lcjBranQ3Qk1ZbDlhTENKcGRVRFp5SExZempJZ1Fad3hRSEZ1bGR6dnM5?oc=5",
+      "date": "2026-12-10T09:53+09:00",
+      "press": "팍스경제TV",
+      "topic": "건설 협력업체 모집"
+    },
+    {
+      "title": "해상풍력 보급 확대, 가격 인하보다 사업 실현 가능성 높여야 - 일렉트릭파워",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02REJld04xbVREWVpCNHRRSXhBT1E4MmxyU1RfdFJGNXFhWkE2QkUwQTNzV3pmNGcwMjZVbVJjRlp1d1hlUUJNM3RrZHJQNERJLUw0MGpRSnZsZi1FUlAxZlpaeVMxdw?oc=5",
+      "date": "2026-12-09T19:05+09:00",
+      "press": "일렉트릭파워",
+      "topic": "전문건설 입찰 제도"
     },
     {
       "title": "경기도일자리재단, 반도체 건설 전문인력 양성 나선다…관계기관 맞손 - 경기신문",
@@ -99,6 +106,13 @@
       "date": "2026-12-09T17:00+09:00",
       "press": "건설이코노미뉴스",
       "topic": "전문건설 입찰 제도"
+    },
+    {
+      "title": "경기도일자리재단, 반도체 건설 전문인력 양성 나선다 - 서남투데이",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoYXZKTjFkSEh1WVFadEFTMzVUTGRCdXE1TzM1SjhpNlM1V1JlOFQ2MHA4cVZ6YkRmNHZGOFpMakpTaTVXOF9FX2ZtaXIzMGd1Yk5DWnBrcC02QQ?oc=5",
+      "date": "2026-12-09T11:22+09:00",
+      "press": "서남투데이",
+      "topic": "건설 협력업체 모집"
     },
     {
       "title": "경기도일자리재단, 반도체 건설인력 수요에 선제 대응…인력양성 업무협약 - 불탑뉴스",
