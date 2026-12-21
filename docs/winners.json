@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21T11:06+09:00",
+  "updated_at": "2026-12-21T17:53+09:00",
   "status": "낙찰정보 수집 실패 · 공공데이터포털에서 낙찰정보서비스 활용신청 필요할 수 있음",
   "diagnostics": {
     "scanned": 0,
     "matched": 0,
-    "error": "ScsbidInfoService: URLError <urlopen error timed out>"
+    "error": "ScsbidInfoService: RemoteDisconnected Remote end closed connection without response"
   },
   "projects": [],
   "companies": []
