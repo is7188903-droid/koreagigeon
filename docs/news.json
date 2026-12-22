@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:56+09:00",
+  "updated_at": "2026-12-22T10:25+09:00",
   "status": "정상",
   "items": [
     {
@@ -24,13 +24,6 @@
       "topic": "학교 시설 창호 교체"
     },
     {
-      "title": "올해 건설업계 관심사는···시공능력평가·에너지 수급난·공공계약 변화 - 대한전문건설신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0QkItTDVmQVBNX3lrN21uVVZobEhmcTlfMlR5SHRVUXRuNWxkRW0xeXpZcnQzcjRUWWpuVWl3WmJmVGdHT3hsS0lRUFlmR3VDNW13anlrZk9RSTJyVTE2d2UtaWFndG9s0gFsQVVfeXFMTWdjQTY5cm1UNFBOWnFYWU5hcXAxY09uZFlOOFdMVUthMHRpVjViN1FKWmotYVZMNHNFVjVmVTJGRUJuZEpNNVduUldCdm1CV29zY2dBWGVmdUlsbnFZeWFsaG1KQjNESHhnUnhO?oc=5",
-      "date": "2026-12-21T16:59+09:00",
-      "press": "대한전문건설신문",
-      "topic": "전문건설 입찰 제도"
-    },
-    {
       "title": "금속·창호·지붕·건축물협, 연말 맞아 이웃사랑 성금 700만원 전달 - 대한전문건설신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NdUtfSW9yWFF0SS1BeEd1dzBFV3BxUUhFTmZILWpIOVpCTVlQdVo3cWpPTHd6MWljSDVaQUJPUUM1eXR1TlZoUTA2MEFlSnU1SGpCd2FfdllOLUh5NWI1NW9BQ1BfT1hn0gFsQVVfeXFMT0VMSHNaTXhvU29YVTJrVjVscnFzT0k0NXUwV29qdXRDX2lBVFM3ZlN4enRSclNZcEljVzd6c0wtS0ZFN245RFN1WEVuN2hXN0I1R1lNVEF2bU1jVTJnZlZ5VEp5cTRCNzNDX0Zj?oc=5",
       "date": "2026-12-21T16:51+09:00",
@@ -42,13 +35,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoU1dva2tlOGZtYVVqWFp0aFlfZWdzVUtpZVI4alJrcWxQRXRjRWdZaHJOY2RLdlVaOTFDbTFrYk10dDA3U0NuM3JOeVB4U0JpVmJYc2tKcjBMYTN5dWU5Ry1uTEZRbEU?oc=5",
       "date": "2026-12-21T14:36+09:00",
       "press": "안전저널",
-      "topic": "건설 협력업체 모집"
-    },
-    {
-      "title": "[건설업계 동향] 대우건설ㆍ중흥그룹ㆍSH (12.21) - 위클리오늘",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzT1dmS21neWhhVGJ5VWhVYW9NZFQ1eEFMRVFQWkREclNnclV3Z1p4Q0VTNTVpekpTcUZrRzByUkpIMHZHa3lrRlFTZDlxUERsaVZJVkJUUUtSSUFLSW4xZnMtM3FIenh6QkwwRkp3?oc=5",
-      "date": "2026-12-21T14:27+09:00",
-      "press": "위클리오늘",
       "topic": "건설 협력업체 모집"
     },
     {
@@ -150,10 +136,24 @@
       "topic": "건설 협력업체 모집"
     },
     {
+      "title": "해상풍력 보급 확대, 가격 인하보다 사업 실현 가능성 높여야 - 일렉트릭파워",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02REJld04xbVREWVpCNHRRSXhBT1E4MmxyU1RfdFJGNXFhWkE2QkUwQTNzV3pmNGcwMjZVbVJjRlp1d1hlUUJNM3RrZHJQNERJLUw0MGpRSnZsZi1FUlAxZlpaeVMxdw?oc=5",
+      "date": "2026-12-09T19:05+09:00",
+      "press": "일렉트릭파워",
+      "topic": "전문건설 입찰 제도"
+    },
+    {
       "title": "경기도일자리재단, 반도체 건설 전문인력 양성 나선다…관계기관 맞손 - 경기신문",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WTUs5WkVaX2Vwbkl0NE5tUjRsdDVqMjNXNmo0T1pBOEkxR2F1UVhnek9wSGxHRy1CZWtPU3dabHFneGxPZXNRcFZpTFNFeFFlOWY1ZVlGQ09GSURBVXFNU3F3?oc=5",
       "date": "2026-12-09T17:00+09:00",
       "press": "경기신문",
+      "topic": "건설 협력업체 모집"
+    },
+    {
+      "title": "경기도일자리재단-수원고용센터·건설근로자공제회 경기지사 반도체 건설인력 양성 협약 - 프레시안",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU3ZBenJNMnJvOXZreDQwUmZycUUzazItV19xeEhiczJTSUR0N2kxeEZZWkpwdkVjY3lOWmsxT0UtYVg2TnZPaTlHZGliNm90S254VGc0d3FIR3JEMTRjMXJJS2dMdUZJV2Q2bDdYTTZIT2pGX0R5eXlOS3lfN3FmWTdfOWFoN2pSQ1ZpbkhyajVqcF9LVEVGMmw3Yk5zbEktQlUwY2NiUzQtWmx2eGI0cQ?oc=5",
+      "date": "2026-12-09T17:00+09:00",
+      "press": "프레시안",
       "topic": "건설 협력업체 모집"
     },
     {
