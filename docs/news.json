@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-23T18:58+09:00",
+  "updated_at": "2026-12-24T02:16+09:00",
   "status": "정상",
   "items": [
-    {
-      "title": "책임경영으로 제주 건설산업 선도 - 제주일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByUGNOYi1yaVk0dDRxNVZpN1dHQ1pNSFo5R09BS1RnVm45MV9GSTJxSkE3dVlZS05NZ0tDVXBVMDFZbFRfei1BNHlyS0d5d0ZFeFl0TktyYy1uTklDMzRXUncycm9OY2wwVmFPeA?oc=5",
-      "date": "2026-12-23T17:11+09:00",
-      "press": "제주일보",
-      "topic": "건설 협력업체 모집"
-    },
     {
       "title": "안양시, 건설 현장 상생 협약으로 3년간 2102억원 지역경제 유입 - 대한경제",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OMHVTN19SckxHemV4cTRiejVnR3pES3VRZFo0dFd4VW9vOWRQRTVEYV91UWh4Q3ZMa2VZQkF5aC1PTEJCeDVlRnNOM0ZmS09EaHJoYjFpT2FzalFSOFlQUC1TOFpKUUI3X0RRejR4Y1EwZ1lL?oc=5",
@@ -38,11 +31,25 @@
       "topic": "건설 협력업체 모집"
     },
     {
+      "title": "안양시, 민간·공공 건설 상생으로 3년간 2102억 지역경제 유입 효과 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzcTB4MTN0a3c0UEVjNFVoWGprMmNnVWlIb0RSX2xUdW1FVGVHZWRKQVpfX0hZQm9rSE50WUlnLWt1eHRjNmFSSU1KWXFOS0J6MC1lTEZyX3hxMmtj?oc=5",
+      "date": "2026-12-23T15:43+09:00",
+      "press": "뉴스핌",
+      "topic": "전문건설 입찰 제도"
+    },
+    {
       "title": "고물가·경기침체 속 협력사 동반성장…중흥건설그룹 상생 문화 공고히 - 뉴스티앤티",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOX1BZS2RTc1RtU0d2TndxQVZjQ29razc3U05aazN2Zm1wOFVqS0ZYVTQtV0J0dXJUSndzTkVuNFZRR1FtS09TX3E4Ykl3RU1mRTl2T2NuUUs2Sjc5TjVOWG8xSk5qN0g5bHc?oc=5",
       "date": "2026-12-23T14:55+09:00",
       "press": "뉴스티앤티",
       "topic": "건설 협력업체 모집"
+    },
+    {
+      "title": "안양시 민간 상생 3년, 2102억 지역에 안착 > 뉴스 - 더코리아",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1iNjYxSmVSb3RnMXg4SlJuWTJSVE1DOXM3OFdBWWZ6ZWxEeG8ydWNLN1pEM3Q3ZnRvQm0yX3JXTVJoemlF?oc=5",
+      "date": "2026-12-23T10:52+09:00",
+      "press": "더코리아",
+      "topic": "전문건설 입찰 제도"
     },
     {
       "title": "경기도교육청, 사립학교 폐자재 재활용으로 예산 2억원 절감 - 안전신문",
@@ -73,24 +80,17 @@
       "topic": "학교 시설 창호 교체"
     },
     {
-      "title": "안민석 교육감, 사립학교 시설행정에 새 바람…예산 효율 높이고 교육환경 개선 - 필드뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TUlZXRWJyb1BVUmRqMUtMUl8tN3JSbEM1T1hENFRRUnMzc1dJSWFjaHBTaEdLSFJ0U2V3VzJ2UEZyd2NOem0tNnUta3llb1VHeEhCZDE4MGtpT01rTTROd2lIZ3VTNU9D0gFsQVVfeXFMTlctQllER216aG1QWGVjdmZZRHVfUnE2Uy03SVBVcGFMUUhpWDltbG81aHo3VWpFZUhGemoxRWZGb29EUk5oMG9TUFUycGw3OENoTXI1dlB2UmJhenVuSkxFaldVQS14QmZuZVNG?oc=5",
-      "date": "2026-12-22T14:32+09:00",
-      "press": "필드뉴스",
-      "topic": "학교 시설 창호 교체"
-    },
-    {
-      "title": "충북 건설사, 고용보험료로 실무교육 받는다…교육비 환급 지원 - 더팩트",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PU3MyS1AyeUxMQUVTcHAzeExUajVlMUZIUW9VSXFpZjBieHU5cTgzWVJ6Ni1JeU5wQ1ZUeWc1VkJvOTNpcEVYMDk0WkpueWJqMlVxd2N30gFQQVVfeXFMTU1sZktnNktFTjNYMUdqT3duNGc2dndmbXN3NF9ZR3AzaG1wd09abHRqdGZ4Q1l0aVh1REF1c0lxbjJOUXlMcE9MZG9nRWF4dDU?oc=5",
-      "date": "2026-12-22T14:32+09:00",
-      "press": "더팩트",
-      "topic": "전문건설 입찰 제도"
-    },
-    {
       "title": "경기도교육청, 사립학교 시설공사 예산 2억원 아꼈다 - 스마트비즈",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XekFNUUNqVVNKN0FXRDcwbldkZy1xcjlwOXJ1WElGTG15dTdQMXBhS0xLeHp6ZVRjLWJReDRsSDB2czJWNndpcTFtSlNmZ2pFYXB1TEd6emdVYlE0dUdSakdpZVdKSVcyeEhQNg?oc=5",
       "date": "2026-12-22T14:21+09:00",
       "press": "스마트비즈",
+      "topic": "학교 시설 창호 교체"
+    },
+    {
+      "title": "경기도교육청, 사립학교 시설사업 기술지원 고도화로 집행 효율·탄소중립·디지털 혁신 성과 - 하나뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53U0Y5M2hoRHBKVjVXcExsZGNCV1JOaVNBd29yekNrbTlPZWVPMzJLcmtVMDNkV25kekRwMjdPM21LQzJOUDFkMTRGTU84MUswZ25LWjVITlVqWTNGbUFBZlNPMEw4X0hPVE84S3Rn?oc=5",
+      "date": "2026-12-22T13:14+09:00",
+      "press": "하나뉴스",
       "topic": "학교 시설 창호 교체"
     },
     {
@@ -136,11 +136,18 @@
       "topic": "학교 시설 창호 교체"
     },
     {
-      "title": "금속·창호·지붕·건축물협, 연말 맞아 이웃사랑 성금 700만원 전달 - 대한전문건설신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NdUtfSW9yWFF0SS1BeEd1dzBFV3BxUUhFTmZILWpIOVpCTVlQdVo3cWpPTHd6MWljSDVaQUJPUUM1eXR1TlZoUTA2MEFlSnU1SGpCd2FfdllOLUh5NWI1NW9BQ1BfT1hn0gFsQVVfeXFMT0VMSHNaTXhvU29YVTJrVjVscnFzT0k0NXUwV29qdXRDX2lBVFM3ZlN4enRSclNZcEljVzd6c0wtS0ZFN245RFN1WEVuN2hXN0I1R1lNVEF2bU1jVTJnZlZ5VEp5cTRCNzNDX0Zj?oc=5",
-      "date": "2026-12-21T16:51+09:00",
-      "press": "대한전문건설신문",
+      "title": "순천시, 산림사업 수의계약 10건 1억 9100만 원…업체 자격 검증은? - 더팩트",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mNnV0QmE0R05BczNCTjUyd1pVQWxLdGpaZU5EMmVxTk5lc2RWY1ltMHR2SUVRczhSaGdUZnRySkFYaV9uM2RXQUtSRndHZERBTGFhVFc4S1RhX21PdnhVU0FRcWhKaE9odklJ0gFqQVVfeXFMUEFPMjk2NWQ0TnJIa28xd25fWENQQWVDRmtrUXZQUTdReUw1STZMLVFRTDJoOEJNcTQtVkVWNm1LdzFRaFdtTzVMNlJyOWJkZmdoYmZfdjVqTVAwelpYbG11WEprUTl4UjBDdw?oc=5",
+      "date": "2026-12-21T16:46+09:00",
+      "press": "더팩트",
       "topic": "금속창호 공사"
+    },
+    {
+      "title": "중흥장학회, 광주·전남 고교생 183명에 장학금 1억8300만원 전달 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Vd2JRZHpCcmJPUUpCUEJxQjV1Z2ZIMVN4TFlGVkZDVTJDS25yMGt6d1k3TVcyeUVPUXlGNEJfTWRKYlRsUlhzdDJEOExvQkp6NkVzcg?oc=5",
+      "date": "2026-12-21T13:16+09:00",
+      "press": "이투데이",
+      "topic": "건설 협력업체 모집"
     },
     {
       "title": "정용남 서울안전기업 대표, 정읍 발전 위해 고향사랑기부금 200만원 기탁 - 뉴스파이어",
@@ -148,6 +155,13 @@
       "date": "2026-12-21T09:54+09:00",
       "press": "뉴스파이어",
       "topic": "금속창호 공사"
+    },
+    {
+      "title": "[집중조명] 공정 건설 실현 위한 주계약자 공동도급 ④ - 기계설비신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94dEJMdUdvakYwT2I2ZmZXSXhvVzZvaXp5SUJ2WlR1SGY1SjFJNUFqaVhrUDdvVzRCNWtOVDlNV2t2cS1WUmY1ZVhMYTdwYUFmRm9mT2dEMXpreVZkM3dBYWwxRzFTV0VFcU94MQ?oc=5",
+      "date": "2026-12-21T06:00+09:00",
+      "press": "기계설비신문",
+      "topic": "전문건설 입찰 제도"
     },
     {
       "title": "군수품 '묻지마 투찰' 꼼짝마!…내년 1월부터 공급입찰 전원 보증금 - 조달경제신문",
@@ -185,32 +199,11 @@
       "topic": "전문건설 입찰 제도"
     },
     {
-      "title": "한국도로공사, 입찰업체 평가 'AI 부정행위' 원천 차단 - 한국건설신문",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wdnN0bDIxbm9rVFUzd2huVnJhUXJzcEJudFBzcjRiZElqdmNIRFhqbG9vUWZFRVdqbTZsZUxHbVFndWZybWY0dTdweDNhVHItc3NRSGRGY3NjcjFVV3MzNWMzMG9zcU9VaEFz?oc=5",
-      "date": "2026-12-15T13:20+09:00",
-      "press": "한국건설신문",
-      "topic": "전문건설 입찰 제도"
-    },
-    {
-      "title": "[집중조명] 공정 건설 실현 위한 ‘주계약자 공동도급’ ③ - 기계설비신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UcGlLemRxZ2VBVUFnMTU0Yk1Uc3NPcFdBSmpjNGowY3ZkN2VlTDZYVTVVbndwRzBnZHhwd0JnMUt6Y29aN3VVYjRocjJKTTZDLS1oQzVQTVJ4Nzc2dnZicHlmay00OUZ1eDlJNA?oc=5",
-      "date": "2026-12-14T06:00+09:00",
-      "press": "기계설비신문",
-      "topic": "전문건설 입찰 제도"
-    },
-    {
       "title": "전문건설공제조합, 현장 목소리 반영한 제도 개선 나선다 - 국토일보",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91UUNHVXh3dlJROEliZ2FwWUdCY0YxdjhQTnZ3cTR0eDB5SFNQeUp3emhvSDJlXzNQQmd2eFk3WFlfUXVySUR1SlhJZjNfSkQ3eEtoQnFNRXlvUmNfM0g2RnpR?oc=5",
       "date": "2026-12-11T17:07+09:00",
       "press": "국토일보",
       "topic": "전문건설 입찰 제도"
-    },
-    {
-      "title": "[분양공고 톺아보기] '용인 반도체클러스터 라온프라이빗 파크원', 반경 2.4㎞에 폐수·폐기물…공고엔 \"이의 제기 못 한다\" - 한국농어촌방송",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10aElvaVd6RUZmU0EwSGNiZnhiTFR0VXlWQWNTaFlEOC1nQUxXem1MMFd6VENEbk9XeWtVZ0htblJicml2aFVnMTdEQnpLTUprZERHbk9XY0x0c0U0WmJqR28tODZZUQ?oc=5",
-      "date": "2026-12-11T13:00+09:00",
-      "press": "한국농어촌방송",
-      "topic": "건설 협력업체 모집"
     }
   ]
 }
