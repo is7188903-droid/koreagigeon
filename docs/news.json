@@ -1,13 +1,48 @@
 {
-  "updated_at": "2026-12-23T11:19+09:00",
+  "updated_at": "2026-12-23T18:58+09:00",
   "status": "정상",
   "items": [
     {
-      "title": "안양시 민간 상생 3년, 2102억 지역에 안착 > 뉴스 - 더코리아",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1iNjYxSmVSb3RnMXg4SlJuWTJSVE1DOXM3OFdBWWZ6ZWxEeG8ydWNLN1pEM3Q3ZnRvQm0yX3JXTVJoemlF?oc=5",
-      "date": "2026-12-23T10:52+09:00",
-      "press": "더코리아",
+      "title": "책임경영으로 제주 건설산업 선도 - 제주일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByUGNOYi1yaVk0dDRxNVZpN1dHQ1pNSFo5R09BS1RnVm45MV9GSTJxSkE3dVlZS05NZ0tDVXBVMDFZbFRfei1BNHlyS0d5d0ZFeFl0TktyYy1uTklDMzRXUncycm9OY2wwVmFPeA?oc=5",
+      "date": "2026-12-23T17:11+09:00",
+      "press": "제주일보",
+      "topic": "건설 협력업체 모집"
+    },
+    {
+      "title": "안양시, 건설 현장 상생 협약으로 3년간 2102억원 지역경제 유입 - 대한경제",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OMHVTN19SckxHemV4cTRiejVnR3pES3VRZFo0dFd4VW9vOWRQRTVEYV91UWh4Q3ZMa2VZQkF5aC1PTEJCeDVlRnNOM0ZmS09EaHJoYjFpT2FzalFSOFlQUC1TOFpKUUI3X0RRejR4Y1EwZ1lL?oc=5",
+      "date": "2026-12-23T16:58+09:00",
+      "press": "대한경제",
       "topic": "전문건설 입찰 제도"
+    },
+    {
+      "title": "중흥건설그룹, 우수협력사 선정 및 포상…실질적 파트너십 확대 - 위키리크스한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZaUJYc3lOLTZlWmFHZ3FBVmFGcS1ndFVGaXppdmJKcThLcEFuN0hFclR4TExqb290QUVLQ0wyODFSZVQ5ZUdESVF0X2dTSjJuVkFWWTFrTWdKTGxkUGZBa0FESnRNeVlyM0ZFRks1elU?oc=5",
+      "date": "2026-12-23T16:52+09:00",
+      "press": "위키리크스한국",
+      "topic": "건설 협력업체 모집"
+    },
+    {
+      "title": "안양시, 민간 건설 현장과 '상생 협약'…3년간 '2102억' 지역 경제 유입 - 경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01TFpoRlhIWGJDdlFrRVFHa2pjMmpEMFJ0WlF1RV9mcDl5dGtKT3pPZjN3aGFOeWxBTVNGQW9tcExJclpMNnJreGViN3pNOF9KczBmUjg4U3ZQUGd5d2NKTWpB?oc=5",
+      "date": "2026-12-23T16:37+09:00",
+      "press": "경기신문",
+      "topic": "전문건설 입찰 제도"
+    },
+    {
+      "title": "중흥건설그룹, 올해 우수협력사 28곳 선정…계약이행보증 면제 등 혜택 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xZUczTGtyOE1Ld3g0QU81ZkhKbDRibURVbXpMRF94RTg0VTZTZWRGYkVnOG5yRjBITmdtdGhqUnROM0tDM2tTWThKVnREb281X3ZiSQ?oc=5",
+      "date": "2026-12-23T16:14+09:00",
+      "press": "이투데이",
+      "topic": "건설 협력업체 모집"
+    },
+    {
+      "title": "고물가·경기침체 속 협력사 동반성장…중흥건설그룹 상생 문화 공고히 - 뉴스티앤티",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOX1BZS2RTc1RtU0d2TndxQVZjQ29razc3U05aazN2Zm1wOFVqS0ZYVTQtV0J0dXJUSndzTkVuNFZRR1FtS09TX3E4Ykl3RU1mRTl2T2NuUUs2Sjc5TjVOWG8xSk5qN0g5bHc?oc=5",
+      "date": "2026-12-23T14:55+09:00",
+      "press": "뉴스티앤티",
+      "topic": "건설 협력업체 모집"
     },
     {
       "title": "경기도교육청, 사립학교 폐자재 재활용으로 예산 2억원 절감 - 안전신문",
@@ -38,17 +73,24 @@
       "topic": "학교 시설 창호 교체"
     },
     {
+      "title": "안민석 교육감, 사립학교 시설행정에 새 바람…예산 효율 높이고 교육환경 개선 - 필드뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TUlZXRWJyb1BVUmRqMUtMUl8tN3JSbEM1T1hENFRRUnMzc1dJSWFjaHBTaEdLSFJ0U2V3VzJ2UEZyd2NOem0tNnUta3llb1VHeEhCZDE4MGtpT01rTTROd2lIZ3VTNU9D0gFsQVVfeXFMTlctQllER216aG1QWGVjdmZZRHVfUnE2Uy03SVBVcGFMUUhpWDltbG81aHo3VWpFZUhGemoxRWZGb29EUk5oMG9TUFUycGw3OENoTXI1dlB2UmJhenVuSkxFaldVQS14QmZuZVNG?oc=5",
+      "date": "2026-12-22T14:32+09:00",
+      "press": "필드뉴스",
+      "topic": "학교 시설 창호 교체"
+    },
+    {
+      "title": "충북 건설사, 고용보험료로 실무교육 받는다…교육비 환급 지원 - 더팩트",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PU3MyS1AyeUxMQUVTcHAzeExUajVlMUZIUW9VSXFpZjBieHU5cTgzWVJ6Ni1JeU5wQ1ZUeWc1VkJvOTNpcEVYMDk0WkpueWJqMlVxd2N30gFQQVVfeXFMTU1sZktnNktFTjNYMUdqT3duNGc2dndmbXN3NF9ZR3AzaG1wd09abHRqdGZ4Q1l0aVh1REF1c0lxbjJOUXlMcE9MZG9nRWF4dDU?oc=5",
+      "date": "2026-12-22T14:32+09:00",
+      "press": "더팩트",
+      "topic": "전문건설 입찰 제도"
+    },
+    {
       "title": "경기도교육청, 사립학교 시설공사 예산 2억원 아꼈다 - 스마트비즈",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XekFNUUNqVVNKN0FXRDcwbldkZy1xcjlwOXJ1WElGTG15dTdQMXBhS0xLeHp6ZVRjLWJReDRsSDB2czJWNndpcTFtSlNmZ2pFYXB1TEd6emdVYlE0dUdSakdpZVdKSVcyeEhQNg?oc=5",
       "date": "2026-12-22T14:21+09:00",
       "press": "스마트비즈",
-      "topic": "학교 시설 창호 교체"
-    },
-    {
-      "title": "경기도교육청, 사립학교 시설사업 기술지원 고도화로 집행 효율·탄소중립·디지털 혁신 성과 - 하나뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53U0Y5M2hoRHBKVjVXcExsZGNCV1JOaVNBd29yekNrbTlPZWVPMzJLcmtVMDNkV25kekRwMjdPM21LQzJOUDFkMTRGTU84MUswZ25LWjVITlVqWTNGbUFBZlNPMEw4X0hPVE84S3Rn?oc=5",
-      "date": "2026-12-22T13:14+09:00",
-      "press": "하나뉴스",
       "topic": "학교 시설 창호 교체"
     },
     {
@@ -99,13 +141,6 @@
       "date": "2026-12-21T16:51+09:00",
       "press": "대한전문건설신문",
       "topic": "금속창호 공사"
-    },
-    {
-      "title": "중흥장학회, 광주·전남 고교생 183명에 장학금 1억8300만원 전달 - 이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Vd2JRZHpCcmJPUUpCUEJxQjV1Z2ZIMVN4TFlGVkZDVTJDS25yMGt6d1k3TVcyeUVPUXlGNEJfTWRKYlRsUlhzdDJEOExvQkp6NkVzcg?oc=5",
-      "date": "2026-12-21T13:16+09:00",
-      "press": "이투데이",
-      "topic": "건설 협력업체 모집"
     },
     {
       "title": "정용남 서울안전기업 대표, 정읍 발전 위해 고향사랑기부금 200만원 기탁 - 뉴스파이어",
@@ -176,27 +211,6 @@
       "date": "2026-12-11T13:00+09:00",
       "press": "한국농어촌방송",
       "topic": "건설 협력업체 모집"
-    },
-    {
-      "title": "김성제 의왕시장 “공정한 건설시장 조성과 지역건설산업 활성화 추진할 것” - 의왕미디어저널",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMTlRYdTlCeHI5WjJ5NEVmZWRLMy0zSXp1bUNTeTRwcnhQZzZiU2JuLU9wckFXT1gtYUpEQ2FCTFgtSllkZ3FvaDBvMXFPNjJrV1ZPcEUzZGoxblp4NHRQOTVwUXd6bFBoWm9LRmd3?oc=5",
-      "date": "2026-12-09T18:33+09:00",
-      "press": "의왕미디어저널",
-      "topic": "전문건설 입찰 제도"
-    },
-    {
-      "title": "경기도일자리재단, 반도체 건설 전문인력 양성 나선다…관계기관 맞손 - 경기신문",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WTUs5WkVaX2Vwbkl0NE5tUjRsdDVqMjNXNmo0T1pBOEkxR2F1UVhnek9wSGxHRy1CZWtPU3dabHFneGxPZXNRcFZpTFNFeFFlOWY1ZVlGQ09GSURBVXFNU3F3?oc=5",
-      "date": "2026-12-09T17:00+09:00",
-      "press": "경기신문",
-      "topic": "건설 협력업체 모집"
-    },
-    {
-      "title": "전문건설협회 서울시회, 서울시장 단체표창 수상 쾌거 - 건설이코노미뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BVTlpU284M1hONXpCWHoydFNwR0l1MFFUd2lNRlVnSDFDRTZ2ZS1pU0I2OHhjVXFmdXAxY3hld2N3aEJ6aktKX3otREM4WlZKbkxsWDZ1NVNCX1BKbXI2MVAxMGJZUQ?oc=5",
-      "date": "2026-12-09T17:00+09:00",
-      "press": "건설이코노미뉴스",
-      "topic": "전문건설 입찰 제도"
     }
   ]
 }
