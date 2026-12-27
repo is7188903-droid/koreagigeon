@@ -1,11 +1,765 @@
 {
-  "updated_at": "2026-12-27T16:14+09:00",
-  "status": "낙찰정보 수집 실패 · 공공데이터포털에서 낙찰정보서비스 활용신청 필요할 수 있음",
+  "updated_at": "2026-12-27T23:37+09:00",
+  "status": "최근 45일 낙찰 867건 중 건축공사 30건",
   "diagnostics": {
-    "scanned": 0,
-    "matched": 0,
-    "error": "ScsbidInfoService: RemoteDisconnected Remote end closed connection without response"
+    "scanned": 867,
+    "matched": 30,
+    "error": "",
+    "endpoint": "https://apis.data.go.kr/1230000/as/ScsbidInfoService/getScsbidListSttusCnstwk",
+    "fields": "bidNtceNo,bidNtceOrd,bidClsfcNo,rbidNo,ntceDivCd,bidNtceNm,prtcptCnum,bidwinnrNm,bidwinnrBizno,bidwinnrCeoNm,bidwinnrAdrs,bidwinnrTelNo,sucsfbidAmt,sucsfbidRate,rlOpengDt,dminsttCd,dminsttNm,rgstDt,fnlSucsfDate,fnlSucsfCorpOfcl"
   },
-  "projects": [],
-  "companies": []
+  "projects": [
+    {
+      "title": "길음 복합문화체육센터 신축공사",
+      "agency": "서울특별시 성북구",
+      "amount": 23359258000,
+      "date": "2026-09-18",
+      "winner": "유호산업개발 주식회사",
+      "ceo": "유정환",
+      "address": "서울특별시 강남구 테헤란로19길 70 (역삼동)",
+      "phone": "02-560-4012",
+      "bizno": "2208184660",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01668564"
+    },
+    {
+      "title": "신갈오거리 도시재생 공유플랫폼 건립사업 건축공사",
+      "agency": "용인도시공사",
+      "amount": 7827644200,
+      "date": "2026-10-22",
+      "winner": "(주)세웅종합건설",
+      "ceo": "김수원",
+      "address": "경기도 평택시 서재로 26-18 (동삭동,더존프라자) 4층",
+      "phone": "031-656-0992",
+      "bizno": "1288151484",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01774112"
+    },
+    {
+      "title": "석남도서관 그린리모델링공사(건축·기계)",
+      "agency": "인천광역시 서해구",
+      "amount": 924375837,
+      "date": "2026-11-02",
+      "winner": "주식회사 미디자인건설",
+      "ceo": "이미숙",
+      "address": "인천광역시 미추홀구 방축로 312 (주안동, 주안제이타워2차 821호)",
+      "phone": "032-438-2346",
+      "bizno": "1318612954",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01792729"
+    },
+    {
+      "title": "[긴급]화정고 교사동 외부창호 개선공사(계속비)",
+      "agency": "경기도교육청 경기도고양교육지원청",
+      "amount": 892357725,
+      "date": "2026-11-11",
+      "winner": "누리이앤씨 주식회사",
+      "ceo": "우영자",
+      "address": "경기도 용인시 기흥구 흥덕2로87번길 18, 비동 504호, 505호 (영덕동, 이시티상가)",
+      "phone": "031-214-2503",
+      "bizno": "1298636763",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01811574"
+    },
+    {
+      "title": "공공건축물 그린리모델링 사업(곤지암도서관) - 건축기계",
+      "agency": "경기도 광주시",
+      "amount": 671453000,
+      "date": "2026-10-28",
+      "winner": "瑞胤綜合建設 株式會社",
+      "ceo": "이우현",
+      "address": "경기도 성남시 분당구 하오개로 372-0 (운중동)  301호",
+      "phone": "031-719-9677",
+      "bizno": "2298111878",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01787064"
+    },
+    {
+      "title": "아산PSD 사무실 증축공사",
+      "agency": "한국철도공사 대전충남본부",
+      "amount": 665749500,
+      "date": "2026-10-22",
+      "winner": "주식회사 지성",
+      "ceo": "박래창",
+      "address": "충청남도 태안군 태안읍 백화로 121-41",
+      "phone": "041-675-0548",
+      "bizno": "3168100369",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01771417"
+    },
+    {
+      "title": "여의도 지하벙커 시설개선공사(건축·기계)",
+      "agency": "서울특별시",
+      "amount": 605348000,
+      "date": "2026-11-04",
+      "winner": "주식회사 주원산업",
+      "ceo": "설현주",
+      "address": "서울특별시 중랑구 신내역로3길 40-36, 에이동 1106호(신내동, 신내데시앙플렉스)",
+      "phone": "02-948-6901",
+      "bizno": "1328602537",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01793346"
+    },
+    {
+      "title": "[긴급] 능내초 창호교체공사(계속비)",
+      "agency": "경기도교육청 경기도군포의왕교육지원청",
+      "amount": 534792130,
+      "date": "2026-11-10",
+      "winner": "한마음금강건설 주식회사",
+      "ceo": "강은주",
+      "address": "경기도 화성시 효행구 정남면 서봉로 984 , 1동 1층 102호",
+      "phone": "031-374-4168",
+      "bizno": "1248683636",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805150"
+    },
+    {
+      "title": "청양고등학교 외벽수선 및 내진보강공사",
+      "agency": "충청남도교육청 충청남도청양교육지원청",
+      "amount": 438708911,
+      "date": "2026-11-03",
+      "winner": "(주)글로벌건설",
+      "ceo": "김용삼",
+      "address": "충청남도 천안시 서북구 입장면 망향로 1111-2",
+      "phone": "041-583-3006",
+      "bizno": "1378185125",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783925"
+    },
+    {
+      "title": "군포시 공공형 청년주택 청년루리 리모델링 공사(건축ㆍ기계) 입찰공고",
+      "agency": "군포도시공사",
+      "amount": 406201660,
+      "date": "2026-11-05",
+      "winner": "예담종합건설 주식회사",
+      "ceo": "김인겸",
+      "address": "경기도 파주시 탄현면 필승로 468-0",
+      "phone": "031-947-9725",
+      "bizno": "5028604049",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01795086"
+    },
+    {
+      "title": "대상㈜ 마곡 어린이집 인테리어 공사",
+      "agency": "대상주식회사",
+      "amount": 400000000,
+      "date": "2026-11-12",
+      "winner": "주식회사 천일디자인",
+      "ceo": "천충일",
+      "address": "서울특별시 마포구 동교로12안길 9, 4층(서교동, 천일빌딩)",
+      "phone": "02-6953-1001",
+      "bizno": "8548601128",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01812866"
+    },
+    {
+      "title": "서울사근초 교사동 바닥개선 및 출입문개선 공사",
+      "agency": "서울특별시교육청 서울특별시성동광진교육지원청",
+      "amount": 354826500,
+      "date": "2026-11-10",
+      "winner": "주식회사 대림이앤씨",
+      "ceo": "김철식",
+      "address": "서울특별시 서초구 강남대로 305, 1901호(서초동, 현대렉시온)",
+      "phone": "02-588-6771",
+      "bizno": "1148706833",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01789199"
+    },
+    {
+      "title": "화중초 교사동 무석면텍스 설치공사(계속비)",
+      "agency": "경기도교육청 경기도고양교육지원청",
+      "amount": 352997280,
+      "date": "2026-11-06",
+      "winner": "주식회사 동양건영",
+      "ceo": "강훈찬",
+      "address": "경기도 고양시 일산서구 강성로 147, 404호(주엽동, 동문씨티프라자)",
+      "phone": "031-916-7561",
+      "bizno": "1368111969",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01797322"
+    },
+    {
+      "title": "화중초 교사동 석면해체제거공사(계속비)",
+      "agency": "경기도교육청 경기도고양교육지원청",
+      "amount": 341887800,
+      "date": "2026-11-06",
+      "winner": "주식회사 정민",
+      "ceo": "이은규",
+      "address": "경기도 용인시 기흥구 사은로 274-20, 상가동 2층 에이209호 (지곡동)",
+      "phone": "031-284-7644",
+      "bizno": "7368600952",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01797282"
+    },
+    {
+      "title": "경로당 기능보강(읍내2통 경로당 신축사업)",
+      "agency": "충청남도 당진시",
+      "amount": 317001700,
+      "date": "2026-11-05",
+      "winner": "서진산업주식회사",
+      "ceo": "이강수",
+      "address": "충청남도 당진시 원당로 9-17 (원당동, 서진산업(주))",
+      "phone": "041-356-4500",
+      "bizno": "3118106897",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01794897"
+    },
+    {
+      "title": "휘봉고 급식실 환기시설 개선공사(장기계속)",
+      "agency": "서울특별시교육청 서울특별시동부교육지원청",
+      "amount": 314308280,
+      "date": "2026-11-10",
+      "winner": "(주)동현하우스",
+      "ceo": "이현정",
+      "address": "서울특별시 강서구 마곡중앙로 76 (마곡동) 제4층 437호",
+      "phone": "02-2697-5515",
+      "bizno": "5208801404",
+      "near": true,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01804068"
+    },
+    {
+      "title": "거창 공공산후조리원 및 행복맘센터 건립사업 건축공사",
+      "agency": "경상남도 거창군",
+      "amount": 4022269230,
+      "date": "2026-10-22",
+      "winner": "재산종합건설(주)",
+      "ceo": "안정수",
+      "address": "경상남도 양산시 신기강변2길 6 (신기동) 3층",
+      "phone": "055-389-0003",
+      "bizno": "1428600837",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01769349"
+    },
+    {
+      "title": "거창아트갤러리 건립사업 건축공사",
+      "agency": "경상남도 거창군",
+      "amount": 3848506000,
+      "date": "2026-10-29",
+      "winner": "주식회사 삼호건설",
+      "ceo": "임영주",
+      "address": "경상남도 사천시 사천읍 옥산로 30, 4층",
+      "phone": "055-855-0125",
+      "bizno": "6088121467",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01787414"
+    },
+    {
+      "title": "(가칭)광양경로당 및 청소년시설 신축사업 건축 공사",
+      "agency": "제주특별자치도 제주시",
+      "amount": 2007461000,
+      "date": "2026-10-28",
+      "winner": "한섬종합건설주식회사",
+      "ceo": "김영환",
+      "address": "제주특별자치도 제주시 승천로 74 (아라이동,지하층)",
+      "phone": "064-745-1207",
+      "bizno": "6168182280",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01786615"
+    },
+    {
+      "title": "울산고운고등학교 교사동 증축공사(계속비)",
+      "agency": "울산광역시교육청",
+      "amount": 1811159500,
+      "date": "2026-11-10",
+      "winner": "디케이종합건설(주)",
+      "ceo": "이봉영",
+      "address": "울산광역시 중구 성안2길 3 (성안동) ,3층",
+      "phone": "052-709-9881",
+      "bizno": "2088601325",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803494"
+    },
+    {
+      "title": "[긴급]청주동중 씨름부 휴게실 증축 및 기타공사",
+      "agency": "충청북도교육청 충청북도청주교육지원청",
+      "amount": 1309999900,
+      "date": "2026-11-09",
+      "winner": "인종합건설(주)",
+      "ceo": "정기호",
+      "address": "충청북도 청주시 청원구 오창읍 중심상업로 7 오창프라자 (1)507호",
+      "phone": "043-218-9700",
+      "bizno": "3018197111",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01808024"
+    },
+    {
+      "title": "옛 중앙파출소 부지 신축공사(긴급)",
+      "agency": "대구광역시 도시건설본부",
+      "amount": 1159459800,
+      "date": "2026-11-10",
+      "winner": "주식회사 대찬종합건설",
+      "ceo": "정수민",
+      "address": "대구광역시 동구 아양로42길 38 (효목동)",
+      "phone": "053-744-9622",
+      "bizno": "5088135792",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01801880"
+    },
+    {
+      "title": "향림실버빌 외벽 기능보강 공사(총괄)",
+      "agency": "전남광주통합특별시 순천시",
+      "amount": 793049560,
+      "date": "2026-10-30",
+      "winner": "(주)엠에스종합건설",
+      "ceo": "정미애",
+      "address": "전남광주통합특별시 영암군 삼호읍 대불산단1로 142",
+      "phone": "061-462-9886",
+      "bizno": "4118184494",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01787262"
+    },
+    {
+      "title": "국립익산박물관 수해방지 시설개선공사(건축)",
+      "agency": "문화체육관광부 국립중앙박물관 익산박물관",
+      "amount": 581828113,
+      "date": "2026-11-05",
+      "winner": "동림종합건설주식회사",
+      "ceo": "공후식",
+      "address": "전남광주통합특별시 화순군 화순읍 시장길 5",
+      "phone": "061-373-2560",
+      "bizno": "4118111837",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01784997"
+    },
+    {
+      "title": "[경쟁입찰]한전KDN 본사 K-ECP 실증센터 구축 건축·기계공사",
+      "agency": "한전KDN(주)",
+      "amount": 466906900,
+      "date": "2026-11-05",
+      "winner": "주식회사 하람",
+      "ceo": "최나영",
+      "address": "전남광주통합특별시 순천시 제일대학길 6 , 3층 (덕월동)",
+      "phone": "061-902-1034",
+      "bizno": "4748100312",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01797208"
+    },
+    {
+      "title": "2026년 늘푸른실버타운 노후(위험) 외벽 교체공사",
+      "agency": "사회복지법인 금화늘푸른복지재단",
+      "amount": 406570000,
+      "date": "2026-11-09",
+      "winner": "(주)영림아이엔티",
+      "ceo": "김재율",
+      "address": "대구광역시 북구 동북로 117, 1401호(sw벤처타워)",
+      "phone": "053-267-5545",
+      "bizno": "5048605632",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01799594"
+    },
+    {
+      "title": "삼성초 본관 환경개선 및 후관 석면교체공사",
+      "agency": "충청북도교육청 충청북도음성교육지원청",
+      "amount": 373473330,
+      "date": "2026-11-03",
+      "winner": "강동건설 주식회사",
+      "ceo": "이상철",
+      "address": "충청북도 제천시 탑안로 121-0 (장락동)",
+      "phone": "043-648-0214",
+      "bizno": "3088700716",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01774269"
+    },
+    {
+      "title": "전남광역정신건강복지센터 리모델링 공사(건축)",
+      "agency": "전라남도광역정신건강복지센터",
+      "amount": 329309000,
+      "date": "2026-11-13",
+      "winner": "주식회사 예담건설",
+      "ceo": "이충원",
+      "address": "전남광주통합특별시 순천시 순천만정원로 78-0 (풍덕동)402호",
+      "phone": "061-811-2004",
+      "bizno": "1918100038",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01819211"
+    },
+    {
+      "title": "죽도시장 상인교육장 리모델링 공사",
+      "agency": "경상북도 포항시",
+      "amount": 309092918,
+      "date": "2026-11-12",
+      "winner": "주식회사 건완",
+      "ceo": "김종완",
+      "address": "경상북도 포항시 북구 장량로1번길 16(장성동)",
+      "phone": "054-232-8283",
+      "bizno": "5448800852",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01815622"
+    },
+    {
+      "title": "거제수협 장승포 냉동공장 기계설비공사",
+      "agency": "경남 거제시 거제수산업협동조합",
+      "amount": 304437870,
+      "date": "2026-11-10",
+      "winner": "주식회사 뉴프리져",
+      "ceo": "이석천",
+      "address": "부산광역시 사하구 하신번영로 177번길 22(신평동)",
+      "phone": "051-203-1258",
+      "bizno": "6468703968",
+      "near": false,
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01804202"
+    }
+  ],
+  "companies": [
+    {
+      "name": "유호산업개발 주식회사",
+      "ceo": "유정환",
+      "address": "서울특별시 강남구 테헤란로19길 70 (역삼동)",
+      "phone": "02-560-4012",
+      "near": true,
+      "count": 1,
+      "total": 23359258000,
+      "projects": [
+        "길음 복합문화체육센터 신축공사"
+      ]
+    },
+    {
+      "name": "(주)세웅종합건설",
+      "ceo": "김수원",
+      "address": "경기도 평택시 서재로 26-18 (동삭동,더존프라자) 4층",
+      "phone": "031-656-0992",
+      "near": true,
+      "count": 1,
+      "total": 7827644200,
+      "projects": [
+        "신갈오거리 도시재생 공유플랫폼 건립사업 건축공사"
+      ]
+    },
+    {
+      "name": "주식회사 미디자인건설",
+      "ceo": "이미숙",
+      "address": "인천광역시 미추홀구 방축로 312 (주안동, 주안제이타워2차 821호)",
+      "phone": "032-438-2346",
+      "near": true,
+      "count": 1,
+      "total": 924375837,
+      "projects": [
+        "석남도서관 그린리모델링공사(건축·기계)"
+      ]
+    },
+    {
+      "name": "누리이앤씨 주식회사",
+      "ceo": "우영자",
+      "address": "경기도 용인시 기흥구 흥덕2로87번길 18, 비동 504호, 505호 (영덕동, 이시티상가)",
+      "phone": "031-214-2503",
+      "near": true,
+      "count": 1,
+      "total": 892357725,
+      "projects": [
+        "[긴급]화정고 교사동 외부창호 개선공사(계속비)"
+      ]
+    },
+    {
+      "name": "瑞胤綜合建設 株式會社",
+      "ceo": "이우현",
+      "address": "경기도 성남시 분당구 하오개로 372-0 (운중동)  301호",
+      "phone": "031-719-9677",
+      "near": true,
+      "count": 1,
+      "total": 671453000,
+      "projects": [
+        "공공건축물 그린리모델링 사업(곤지암도서관) - 건축기계"
+      ]
+    },
+    {
+      "name": "주식회사 지성",
+      "ceo": "박래창",
+      "address": "충청남도 태안군 태안읍 백화로 121-41",
+      "phone": "041-675-0548",
+      "near": true,
+      "count": 1,
+      "total": 665749500,
+      "projects": [
+        "아산PSD 사무실 증축공사"
+      ]
+    },
+    {
+      "name": "주식회사 주원산업",
+      "ceo": "설현주",
+      "address": "서울특별시 중랑구 신내역로3길 40-36, 에이동 1106호(신내동, 신내데시앙플렉스)",
+      "phone": "02-948-6901",
+      "near": true,
+      "count": 1,
+      "total": 605348000,
+      "projects": [
+        "여의도 지하벙커 시설개선공사(건축·기계)"
+      ]
+    },
+    {
+      "name": "한마음금강건설 주식회사",
+      "ceo": "강은주",
+      "address": "경기도 화성시 효행구 정남면 서봉로 984 , 1동 1층 102호",
+      "phone": "031-374-4168",
+      "near": true,
+      "count": 1,
+      "total": 534792130,
+      "projects": [
+        "[긴급] 능내초 창호교체공사(계속비)"
+      ]
+    },
+    {
+      "name": "(주)글로벌건설",
+      "ceo": "김용삼",
+      "address": "충청남도 천안시 서북구 입장면 망향로 1111-2",
+      "phone": "041-583-3006",
+      "near": true,
+      "count": 1,
+      "total": 438708911,
+      "projects": [
+        "청양고등학교 외벽수선 및 내진보강공사"
+      ]
+    },
+    {
+      "name": "예담종합건설 주식회사",
+      "ceo": "김인겸",
+      "address": "경기도 파주시 탄현면 필승로 468-0",
+      "phone": "031-947-9725",
+      "near": true,
+      "count": 1,
+      "total": 406201660,
+      "projects": [
+        "군포시 공공형 청년주택 청년루리 리모델링 공사(건축ㆍ기계) 입찰공고"
+      ]
+    },
+    {
+      "name": "주식회사 천일디자인",
+      "ceo": "천충일",
+      "address": "서울특별시 마포구 동교로12안길 9, 4층(서교동, 천일빌딩)",
+      "phone": "02-6953-1001",
+      "near": true,
+      "count": 1,
+      "total": 400000000,
+      "projects": [
+        "대상㈜ 마곡 어린이집 인테리어 공사"
+      ]
+    },
+    {
+      "name": "주식회사 대림이앤씨",
+      "ceo": "김철식",
+      "address": "서울특별시 서초구 강남대로 305, 1901호(서초동, 현대렉시온)",
+      "phone": "02-588-6771",
+      "near": true,
+      "count": 1,
+      "total": 354826500,
+      "projects": [
+        "서울사근초 교사동 바닥개선 및 출입문개선 공사"
+      ]
+    },
+    {
+      "name": "주식회사 동양건영",
+      "ceo": "강훈찬",
+      "address": "경기도 고양시 일산서구 강성로 147, 404호(주엽동, 동문씨티프라자)",
+      "phone": "031-916-7561",
+      "near": true,
+      "count": 1,
+      "total": 352997280,
+      "projects": [
+        "화중초 교사동 무석면텍스 설치공사(계속비)"
+      ]
+    },
+    {
+      "name": "주식회사 정민",
+      "ceo": "이은규",
+      "address": "경기도 용인시 기흥구 사은로 274-20, 상가동 2층 에이209호 (지곡동)",
+      "phone": "031-284-7644",
+      "near": true,
+      "count": 1,
+      "total": 341887800,
+      "projects": [
+        "화중초 교사동 석면해체제거공사(계속비)"
+      ]
+    },
+    {
+      "name": "서진산업주식회사",
+      "ceo": "이강수",
+      "address": "충청남도 당진시 원당로 9-17 (원당동, 서진산업(주))",
+      "phone": "041-356-4500",
+      "near": true,
+      "count": 1,
+      "total": 317001700,
+      "projects": [
+        "경로당 기능보강(읍내2통 경로당 신축사업)"
+      ]
+    },
+    {
+      "name": "(주)동현하우스",
+      "ceo": "이현정",
+      "address": "서울특별시 강서구 마곡중앙로 76 (마곡동) 제4층 437호",
+      "phone": "02-2697-5515",
+      "near": true,
+      "count": 1,
+      "total": 314308280,
+      "projects": [
+        "휘봉고 급식실 환기시설 개선공사(장기계속)"
+      ]
+    },
+    {
+      "name": "재산종합건설(주)",
+      "ceo": "안정수",
+      "address": "경상남도 양산시 신기강변2길 6 (신기동) 3층",
+      "phone": "055-389-0003",
+      "near": false,
+      "count": 1,
+      "total": 4022269230,
+      "projects": [
+        "거창 공공산후조리원 및 행복맘센터 건립사업 건축공사"
+      ]
+    },
+    {
+      "name": "주식회사 삼호건설",
+      "ceo": "임영주",
+      "address": "경상남도 사천시 사천읍 옥산로 30, 4층",
+      "phone": "055-855-0125",
+      "near": false,
+      "count": 1,
+      "total": 3848506000,
+      "projects": [
+        "거창아트갤러리 건립사업 건축공사"
+      ]
+    },
+    {
+      "name": "한섬종합건설주식회사",
+      "ceo": "김영환",
+      "address": "제주특별자치도 제주시 승천로 74 (아라이동,지하층)",
+      "phone": "064-745-1207",
+      "near": false,
+      "count": 1,
+      "total": 2007461000,
+      "projects": [
+        "(가칭)광양경로당 및 청소년시설 신축사업 건축 공사"
+      ]
+    },
+    {
+      "name": "디케이종합건설(주)",
+      "ceo": "이봉영",
+      "address": "울산광역시 중구 성안2길 3 (성안동) ,3층",
+      "phone": "052-709-9881",
+      "near": false,
+      "count": 1,
+      "total": 1811159500,
+      "projects": [
+        "울산고운고등학교 교사동 증축공사(계속비)"
+      ]
+    },
+    {
+      "name": "인종합건설(주)",
+      "ceo": "정기호",
+      "address": "충청북도 청주시 청원구 오창읍 중심상업로 7 오창프라자 (1)507호",
+      "phone": "043-218-9700",
+      "near": false,
+      "count": 1,
+      "total": 1309999900,
+      "projects": [
+        "[긴급]청주동중 씨름부 휴게실 증축 및 기타공사"
+      ]
+    },
+    {
+      "name": "주식회사 대찬종합건설",
+      "ceo": "정수민",
+      "address": "대구광역시 동구 아양로42길 38 (효목동)",
+      "phone": "053-744-9622",
+      "near": false,
+      "count": 1,
+      "total": 1159459800,
+      "projects": [
+        "옛 중앙파출소 부지 신축공사(긴급)"
+      ]
+    },
+    {
+      "name": "(주)엠에스종합건설",
+      "ceo": "정미애",
+      "address": "전남광주통합특별시 영암군 삼호읍 대불산단1로 142",
+      "phone": "061-462-9886",
+      "near": false,
+      "count": 1,
+      "total": 793049560,
+      "projects": [
+        "향림실버빌 외벽 기능보강 공사(총괄)"
+      ]
+    },
+    {
+      "name": "동림종합건설주식회사",
+      "ceo": "공후식",
+      "address": "전남광주통합특별시 화순군 화순읍 시장길 5",
+      "phone": "061-373-2560",
+      "near": false,
+      "count": 1,
+      "total": 581828113,
+      "projects": [
+        "국립익산박물관 수해방지 시설개선공사(건축)"
+      ]
+    },
+    {
+      "name": "주식회사 하람",
+      "ceo": "최나영",
+      "address": "전남광주통합특별시 순천시 제일대학길 6 , 3층 (덕월동)",
+      "phone": "061-902-1034",
+      "near": false,
+      "count": 1,
+      "total": 466906900,
+      "projects": [
+        "[경쟁입찰]한전KDN 본사 K-ECP 실증센터 구축 건축·기계공사"
+      ]
+    },
+    {
+      "name": "(주)영림아이엔티",
+      "ceo": "김재율",
+      "address": "대구광역시 북구 동북로 117, 1401호(sw벤처타워)",
+      "phone": "053-267-5545",
+      "near": false,
+      "count": 1,
+      "total": 406570000,
+      "projects": [
+        "2026년 늘푸른실버타운 노후(위험) 외벽 교체공사"
+      ]
+    },
+    {
+      "name": "강동건설 주식회사",
+      "ceo": "이상철",
+      "address": "충청북도 제천시 탑안로 121-0 (장락동)",
+      "phone": "043-648-0214",
+      "near": false,
+      "count": 1,
+      "total": 373473330,
+      "projects": [
+        "삼성초 본관 환경개선 및 후관 석면교체공사"
+      ]
+    },
+    {
+      "name": "주식회사 예담건설",
+      "ceo": "이충원",
+      "address": "전남광주통합특별시 순천시 순천만정원로 78-0 (풍덕동)402호",
+      "phone": "061-811-2004",
+      "near": false,
+      "count": 1,
+      "total": 329309000,
+      "projects": [
+        "전남광역정신건강복지센터 리모델링 공사(건축)"
+      ]
+    },
+    {
+      "name": "주식회사 건완",
+      "ceo": "김종완",
+      "address": "경상북도 포항시 북구 장량로1번길 16(장성동)",
+      "phone": "054-232-8283",
+      "near": false,
+      "count": 1,
+      "total": 309092918,
+      "projects": [
+        "죽도시장 상인교육장 리모델링 공사"
+      ]
+    },
+    {
+      "name": "주식회사 뉴프리져",
+      "ceo": "이석천",
+      "address": "부산광역시 사하구 하신번영로 177번길 22(신평동)",
+      "phone": "051-203-1258",
+      "near": false,
+      "count": 1,
+      "total": 304437870,
+      "projects": [
+        "거제수협 장승포 냉동공장 기계설비공사"
+      ]
+    }
+  ]
 }
