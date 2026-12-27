@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:48+09:00",
+  "updated_at": "2026-12-27T16:14+09:00",
   "status": "정상",
   "items": [
     {
@@ -8,13 +8,6 @@
       "date": "2026-12-26T17:01+09:00",
       "press": "전북도민일보",
       "topic": "금속창호 공사"
-    },
-    {
-      "title": "[정부지원사업] 고용노동부, 건설업 안전보건 상생협력사업 공고… 내년 1월 6일까지 신청 - CEO Economy",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTend6VnZSVk1ld1U3dXdBR0ItMlRra09CYkdnckZBN0JxeHFMRTRCSnJSR2kxdG5BSWRncGRpVzdSNFRRczlEbVRyU2cxT2kwR2Y2bV9JaWZwM21GSVFDaFVyWWZ2d054OG5rUmsteHZkQ3QxV1E?oc=5",
-      "date": "2026-12-25T15:25+09:00",
-      "press": "CEO Economy",
-      "topic": "건설 협력업체 모집"
     },
     {
       "title": "순천시 산림사업 수의계약 10건 자격 논란…시 \"소규모 정비\" 해명 - 프라임경제",
@@ -43,13 +36,6 @@
       "date": "2026-12-24T13:20+09:00",
       "press": "포커스경제",
       "topic": "건설 협력업체 모집"
-    },
-    {
-      "title": "2년 연속 고향사랑기부에 이어 답례품 재기부로 나눔의 가치 더해 - 뉴스파이어",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKMzNROC0zdnB0dnN4VmlGVmowdjRPMUVZQnN4Q2owemowdUs2Z2p3TndIamN2VGFhS1NxZmR1WUJyZUV4dDJRRU04U3NtN3plT3BlLTFzdldOMnV2XzVNS2dHNFczQTJodTRiV091WQ?oc=5",
-      "date": "2026-12-24T11:52+09:00",
-      "press": "뉴스파이어",
-      "topic": "금속창호 공사"
     },
     {
       "title": "충북도회, 2026년 전문건설공사 기성실적 신고·입찰자격 사실조사 강습회 개최 - 대한전문건설신문",
@@ -94,6 +80,13 @@
       "topic": "전문건설 입찰 제도"
     },
     {
+      "title": "경기도교육청, 사립학교 폐자재 재활용으로 예산 2억원 절감 - 안전신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04MmtVTUxFS3N4dFB0WkJKM1B6UzNUYnhXUjlqemJPYnR6enptaTBtSGJnbGNpcU5GNDRyTThiWjRfYm1xUnZnRmlTRXJjUzh6V0FqMExRVnd5cjFnSGM0eTR3X0tQemZhc3JjNmhLNS0?oc=5",
+      "date": "2026-12-23T09:00+09:00",
+      "press": "안전신문",
+      "topic": "학교 시설 창호 교체"
+    },
+    {
       "title": "[진주 24시] 진주시, ‘대동 회생절차 신청’에 협력업체 지원 대책 논의 - 시사저널",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMUlwdWhqR2ZhTUxpZmhVNXRMRmlKZ083R2htY0p0MFJUZ1dUclNnbzFRLW5IZVlLdGZEVHlhWmpDUUIxMWFyT0JLVmlObldXMWJKNlZDVmhCTHh2VWFfZ0hpZGo0LTJyQ0RucDNZMNIBc0FVX3lxTFBlbDNXNjZucXVwQWR6VGhHcmF2NmhGdU9pOXhiMENhLTlKTWlPYTlhb3JocWVYcTVhTWZlSUJQck83Vk1uTTMxSm5QYkJnblRwQTVWQTRONzNuTnZaVFYzbWhNYXFManUyUnZQM1ZxWVlaTWM?oc=5",
       "date": "2026-12-22T16:45+09:00",
@@ -101,10 +94,10 @@
       "topic": "건설 협력업체 모집"
     },
     {
-      "title": "경기도교육청, 사립학교 시설공사 폐자원 재활용… 2억원 예산 절감 - 경기일보",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TSTJseUpsMGxhQ2I2eGJlenYzZER5UEEyYXlVV25vbGVXRU9Gel90QlFqU2xLX2FyOEpqUkVSbEFVS1VnVUMzNGlsTjMxMUduSUR0cnp4bThvbzg?oc=5",
-      "date": "2026-12-22T16:40+09:00",
-      "press": "경기일보",
+      "title": "경기도교육청, 사립학교 시설사업 사전지원 강화…2억 원 절감 - 디스커버리뉴스(DISCOVERYNEWS)",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xRGo2WDlDdUQxRGU0QW9LSkw4ZWpQbVFoQmFCMXYzdnJWVENKV1pGUzQ0QUgyZnBfX1pZSFlHeFdacEt5VHNCR2J3OHEyYmtiY28zVFFteGNJelpDUThaUk5uX05MMGhPNW1TYldWVHVIUQ?oc=5",
+      "date": "2026-12-22T14:51+09:00",
+      "press": "디스커버리뉴스(DISCOVERYNEWS)",
       "topic": "학교 시설 창호 교체"
     },
     {
@@ -115,10 +108,31 @@
       "topic": "학교 시설 창호 교체"
     },
     {
-      "title": "경기교육청, 사립학교 인조 잔디·창틀 재활용해 2억원 절감 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwS0ZyTDVIM01jV3ZKd01WX3E3UmF4VHhvel8weEdOS3REY2VBa0RqTkxNWXdsYm9GV2tRRWtCa3hyQ0M5SWF6SDg2QWhHbDBOUnRjR2paM3QzVG_SAWBBVV95cUxPSjQzS2h3bjdidnY1YWdZVHh3dXJDRWpOMXZ3VVlubk5lTEYtek53WUlyS04xS3g2anB2N2hNcjBHc0V4QmMzaHhjRnlaRUVMdG5ZZHJacFR0LWVHdmF6cVg?oc=5",
-      "date": "2026-12-22T11:17+09:00",
-      "press": "연합뉴스",
+      "title": "충북 건설사, 고용보험료로 실무교육 받는다…교육비 환급 지원 - 더팩트",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PU3MyS1AyeUxMQUVTcHAzeExUajVlMUZIUW9VSXFpZjBieHU5cTgzWVJ6Ni1JeU5wQ1ZUeWc1VkJvOTNpcEVYMDk0WkpueWJqMlVxd2N30gFQQVVfeXFMTU1sZktnNktFTjNYMUdqT3duNGc2dndmbXN3NF9ZR3AzaG1wd09abHRqdGZ4Q1l0aVh1REF1c0lxbjJOUXlMcE9MZG9nRWF4dDU?oc=5",
+      "date": "2026-12-22T14:32+09:00",
+      "press": "더팩트",
+      "topic": "전문건설 입찰 제도"
+    },
+    {
+      "title": "경기도교육청, 사립학교 시설사업 기술지원 고도화로 집행 효율·탄소중립·디지털 혁신 성과 - 하나뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53U0Y5M2hoRHBKVjVXcExsZGNCV1JOaVNBd29yekNrbTlPZWVPMzJLcmtVMDNkV25kekRwMjdPM21LQzJOUDFkMTRGTU84MUswZ25LWjVITlVqWTNGbUFBZlNPMEw4X0hPVE84S3Rn?oc=5",
+      "date": "2026-12-22T13:14+09:00",
+      "press": "하나뉴스",
+      "topic": "학교 시설 창호 교체"
+    },
+    {
+      "title": "경기도교육청, 사립학교 시설사업 폐자재 재활용으로 2억 원 절감 - 뉴스티앤티",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aQ3otTEozSktWM2ZCaGZVeEhqVWRka2d1V09wLTRkUEVBc3J1YzNyMzlrUDRaUFdkZzdzOHBLS0xka09YYm11ajl3LWdUZVZBQ2ZmZEVyM2pESHBScXZSQ2RXbkN0anR3dmc?oc=5",
+      "date": "2026-12-22T11:53+09:00",
+      "press": "뉴스티앤티",
+      "topic": "학교 시설 창호 교체"
+    },
+    {
+      "title": "경기도교육청, 사립학교 시설사업 165건 사전 지원…폐자재 재활용으로 2억 원 절감 - 월드장애인사랑뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xdlNOVEFxQm0xeEVhZDJZbWZVemVfdkh1MUZaVlFKOElqZFM2WUx1WEdfSk9VeThnN3JQUU9FNDJHVks1N09mdmhZeXRXNEFubmc2Y3RaYXVpOE9SclItWFJyQ2dBN1BZcE9XSnozZw?oc=5",
+      "date": "2026-12-22T10:50+09:00",
+      "press": "월드장애인사랑뉴스",
       "topic": "학교 시설 창호 교체"
     },
     {
@@ -129,31 +143,17 @@
       "topic": "금속창호 공사"
     },
     {
-      "title": "[독자위원 칼럼] 건설 현장에서 희망을 찾자 - 울산제일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01cEdndWZnRTRHUV9VQW80STkwZFBDbkZpUVlGZjhXdkh4VjNKRm56Q255ZWRFaHJ6Y21TbVB0amliM3lSNkcxbEZkdmExaVNUTFhXSmFDcG5qeHpoV1U0WWtEaWJXdw?oc=5",
-      "date": "2026-12-21T20:59+09:00",
-      "press": "울산제일일보",
-      "topic": "전문건설 입찰 제도"
+      "title": "[제9회 대한민국 강소기업 대상] 제일함석 산업시설 설계부터 제작·시공·사후관리까지 - 중소기업신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hX042STVjeHJHZG9iLUJidnl5UnhYOV95TG9GaXZvdk9zSHFSOFY4MFlYNHFzalpQR0JQdHpyT1ZOZGl6VWhyemJ6a25kMGtMQjN2RjlBdm4tckZJdFFyZkg2NU1yUjN6UmlESnFR?oc=5",
+      "date": "2026-12-21T19:17+09:00",
+      "press": "중소기업신문",
+      "topic": "금속창호 공사"
     },
     {
       "title": "인천동부교육지원청, 학교 노후시설 개선 우선순위 선정 - 인천교육일보",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lbVNEZ3dlTFZrSEVROGdYU1dMNGdsbGMyclZmVHpIZlFHaGpFZS1IWjB4aGh2Z3I0djJFdXp4XzV6bXBwSGdadnZmVHNWOTJGX1RzbVZQM2JKVjJScjN5ZDQwZ1Vjc2VH?oc=5",
       "date": "2026-12-21T17:27+09:00",
       "press": "인천교육일보",
-      "topic": "학교 시설 창호 교체"
-    },
-    {
-      "title": "중흥장학회, 광주·전남 고교생 183명에 장학금 1억8300만원 전달 - 이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Vd2JRZHpCcmJPUUpCUEJxQjV1Z2ZIMVN4TFlGVkZDVTJDS25yMGt6d1k3TVcyeUVPUXlGNEJfTWRKYlRsUlhzdDJEOExvQkp6NkVzcg?oc=5",
-      "date": "2026-12-21T13:16+09:00",
-      "press": "이투데이",
-      "topic": "건설 협력업체 모집"
-    },
-    {
-      "title": "인천동부교육지원청, 학교 노후시설 개선 우선순위 선정 - 세정포커스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EeFFPdjVnOUtWMjNWQkppNzZqZl9ad3BXN0dJM1RyMHdmSVV1VExFUlM0dUZsOTJNQUhNVzJ6UjBQSC05SENOMW05SGxfc3RHX3B5U0ZOZGhNUDdlclpuUEtWN1JoWE5JQzJ0ZENn?oc=5",
-      "date": "2026-12-21T11:52+09:00",
-      "press": "세정포커스",
       "topic": "학교 시설 창호 교체"
     },
     {
@@ -176,6 +176,13 @@
       "date": "2026-12-18T17:39+09:00",
       "press": "영남연합뉴스",
       "topic": "건설 협력업체 모집"
+    },
+    {
+      "title": "안양시 평촌동, ㈜금성으로부터 이웃돕기 성금 1천만 원 기탁 받아 - 경기핫타임뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JV01Pd0NoMUdObGEtZW9sMXAydmd0dGxXWEpYRU9ZSWRFYWNhbEdqelVFajdBVGQxUWwyNWJNSFVHZVFGenFsNkdzXzl1aGJLN2xudlVId1B4MHAtdkJPaU9hLVhnS3c?oc=5",
+      "date": "2026-12-17T16:30+09:00",
+      "press": "경기핫타임뉴스",
+      "topic": "금속창호 공사"
     },
     {
       "title": "국토부, '무풍지대' 건설업 공제조합에 메스…시공능력평가도 개선 - 스트레이트뉴스",
